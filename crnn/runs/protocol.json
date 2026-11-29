@@ -1,0 +1,15 @@
+{
+  "model": "CNN-BiLSTM-CTC PrIMuS semantic",
+  "baseline": "untouched author graph and vocabulary; official sanity sample must reproduce",
+  "adaptation": "extend exact fractional vocabulary, preserve old indices and blank ID; fine-tune recurrent layers and classifier, frozen original CNN",
+  "dataset": "datasets/arabic_expansion_v2/paired_dataset",
+  "split": "90 train, 8 validation, 10 test; no new test evaluation until validation selection complete",
+  "selection": "maximize validation complete-note F1, then exact microtonal pitch recall, then lower note error rate; include parent candidate",
+  "overfit_gate": "two TRAIN examples; >=95% complete notes and >=95% microtonal pitch recall; discard gate weights",
+  "initial_full_steps": 4000,
+  "validation_every": 250,
+  "learning_rate": 0.0001,
+  "seed": 41,
+  "limits": "Legacy test already seen by prior SMT work; unresolved piece boundaries; exploratory comparison",
+  "sanity_observation": "Native model matches all official semantic notes but omits the final barline; exact tokens and failure of initial overly strict gate retained. No pitch/duration mismatch accepted."
+}

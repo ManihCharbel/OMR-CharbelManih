@@ -1,0 +1,10 @@
+# Install PyTorch first using its CPU or CUDA package index (see README).
+torch==2.6.0
+torchvision==0.21.0
+transformers==4.57.3
+-e ./third_party/page-omr
+verovio
+cairosvg
+music21
+converter21
+zss>=1.2.0

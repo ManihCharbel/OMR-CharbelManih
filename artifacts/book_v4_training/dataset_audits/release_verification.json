@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "manifest_sha256": "3776ce95385af5a0f741589bf323166e26934960e144fc46acda58a210f0478c",
+  "exact_ready_files": 10652,
+  "pairs": 5326,
+  "statistics": {
+    "train": {
+      "pairs": 3559,
+      "notes": 79609,
+      "microtones": 12568,
+      "source_spreads": 36,
+      "source_families": 34
+    },
+    "validation": {
+      "pairs": 1065,
+      "notes": 24303,
+      "microtones": 3750,
+      "source_spreads": 11,
+      "source_families": 9
+    },
+    "test": {
+      "pairs": 702,
+      "notes": 15748,
+      "microtones": 2520,
+      "source_spreads": 7,
+      "source_families": 7
+    }
+  },
+  "train_only_vocabulary_size": 62,
+  "cache_files": 5326,
+  "raw_files_unchanged": 92,
+  "source_staffs": 1869,
+  "visual_sample_count": 208,
+  "visual_sample_source_pages": 173,
+  "visual_scope": "Stratified sample covers every music-bearing source page, all segmented recoveries, 16 old-example revisions and register extremes. Automatic quality checks cover every accepted pair; this is not visual certification of all pairs.",
+  "full_corpus_automated_checks": true,
+  "all_pairs_visually_certified": false,
+  "training_performed": false,
+  "near_duplicate_melody_flags": 0,
+  "near_duplicate_image_flags": 0,
+  "generator_contract_tests_passed": 6
+}

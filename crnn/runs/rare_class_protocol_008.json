@@ -1,0 +1,15 @@
+{
+  "experiment": "rare_class_sampling_008",
+  "parent": "crnn/runs/new_scan_data_006/pilot/best.pt",
+  "parent_sha256": "121d8e2601fa1286176b39ec1567883a9b1392f8d0db59ebdb299d02fcdc79f5",
+  "updates": 30000,
+  "lr": 3e-05,
+  "cnn_lr": 6e-06,
+  "seed": 41,
+  "dataset": "datasets/arabic_expansion_v3/paired_dataset",
+  "change": "Sample training rows with replacement: 50% original replay distribution + 50% fractional joint-class inverse-frequency coverage. No loss or vocabulary change.",
+  "motivation": "Training/validation analysis: 55/113 fractional classes have <=5 observations; 6/7 validation Arabic pitch errors preserve letter and octave.",
+  "selection": "existing validation Arabic pitch recall first, complete F1 second, parent candidate zero; F1 >= parent F1 - .03",
+  "test_policy": "Both evaluation sets have been used before. No test errors or scores determine hyperparameters, stopping or checkpoint choice. They remain outside gradient updates. Results are exploratory, not a fresh benchmark.",
+  "arm_comparison": "Both arms start from run006 best. Compare candidates on validation only. Preserve all results, including regressions."
+}

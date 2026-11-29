@@ -1,0 +1,17 @@
+{
+  "source_sequences": 1242,
+  "cross_split_shingle_candidates": 4372,
+  "similarity_pairs_tested": 2944,
+  "melody_threshold": {
+    "ratio": 0.92,
+    "minimum_matching_elements": 20,
+    "minimum_relative_length": 0.8,
+    "candidate_shingle": 8
+  },
+  "suspected_melodies": [],
+  "image_parents_screened": 1241,
+  "image_threshold": 0.985,
+  "suspected_images": [],
+  "scope": "Additional heuristic screen, not a certified composition identification algorithm. Exact duplicates, 16-event motifs, source families, and neighboring-spread isolation audited separately.",
+  "manifest_sha256": "3776ce95385af5a0f741589bf323166e26934960e144fc46acda58a210f0478c"
+}

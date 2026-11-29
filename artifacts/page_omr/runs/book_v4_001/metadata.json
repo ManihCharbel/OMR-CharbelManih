@@ -1,0 +1,32 @@
+{
+  "args": {
+    "model": "page_omr",
+    "epochs": 5,
+    "batch_size": 12,
+    "run": "book_v4_001"
+  },
+  "native": "/home/charbelmanih/Documents/OMR-CharbelManih/OMR-CharbelManih/.model-cache/page-omr/7288d08f80ea652f0368b2ec8bfea0ca87dbdcb6",
+  "parent": "/home/charbelmanih/Documents/OMR-CharbelManih/OMR-CharbelManih/.model-cache/page-omr/7288d08f80ea652f0368b2ec8bfea0ca87dbdcb6",
+  "native_identity": {
+    "config.yaml": "0aaaf9ded07e22987ecae0e9ffc95295c3aed60cabd417ef9419b5027722e8f6",
+    "download_manifest.json": "b1bd82e3e9afecf92a8c28874a8e54ad92ee5b0cbd9e5f5d3c884477c4b615fb",
+    "omr_model.pt": "4d18332641f8e5798aefb9609a69da5c9bbd704c55246726a05e6562d2a57dbe",
+    "tokenizer_kern_bpe_a1.json": "a10901fb9d3e64557ccf3c1e7f14a36c224b2eedbbd27afd1ff1edb2fa5e8f3f"
+  },
+  "parent_identity": {
+    "config.yaml": "0aaaf9ded07e22987ecae0e9ffc95295c3aed60cabd417ef9419b5027722e8f6",
+    "download_manifest.json": "b1bd82e3e9afecf92a8c28874a8e54ad92ee5b0cbd9e5f5d3c884477c4b615fb",
+    "omr_model.pt": "4d18332641f8e5798aefb9609a69da5c9bbd704c55246726a05e6562d2a57dbe",
+    "tokenizer_kern_bpe_a1.json": "a10901fb9d3e64557ccf3c1e7f14a36c224b2eedbbd27afd1ff1edb2fa5e8f3f"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.6.0+cu124",
+  "seed": 53,
+  "corpus_sha256": "3776ce95385af5a0f741589bf323166e26934960e144fc46acda58a210f0478c",
+  "split_plan_sha256": "5df735846190b8e4a3e42112dcb6912849499495aaa00778fae69ceb9bded500",
+  "selection": "Full V4 validation decoded complete-note F1, then Arabic exact note recall, then Arabic pitch precision. Parent eligible.",
+  "history": [],
+  "attempted_updates": 0,
+  "selected_epoch": 0,
+  "status": "started"
+}

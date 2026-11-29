@@ -1,0 +1,108 @@
+{
+  "SMT": {
+    "legacy_10_staff_test": {
+      "N": 248,
+      "M": 256,
+      "C": 191,
+      "S": 54,
+      "D": 3,
+      "I": 11,
+      "microtonal_reference": 12,
+      "microtonal_pitch_correct": 8,
+      "microtonal_complete_correct": 7,
+      "ordinary_reference": 236,
+      "ordinary_pitch_correct": 190,
+      "complete_note_recall": 0.7701612903225806,
+      "complete_note_precision": 0.74609375,
+      "complete_note_f1": 0.7579365079365079,
+      "note_error_rate": 0.27419354838709675,
+      "microtonal_pitch_recall": 0.6666666666666666,
+      "ordinary_pitch_recall": 0.8050847457627118,
+      "parse_failures": 0,
+      "truncated": 0
+    },
+    "source": "smt/runs/gpu_arabic_expansion_002/metadata.json"
+  },
+  "CRNN": {
+    "legacy_10_staff_test": {
+      "N": 248,
+      "M": 244,
+      "C": 193,
+      "S": 50,
+      "D": 5,
+      "I": 1,
+      "microtonal_reference": 12,
+      "microtonal_pitch_correct": 3,
+      "microtonal_complete_correct": 3,
+      "ordinary_reference": 236,
+      "ordinary_pitch_correct": 203,
+      "complete_note_recall": 0.7782258064516129,
+      "complete_note_precision": 0.7909836065573771,
+      "complete_note_f1": 0.7845528455284553,
+      "note_error_rate": 0.22580645161290322,
+      "pitch_recall": 0.8306451612903226,
+      "microtonal_pitch_recall": 0.25,
+      "microtonal_complete_recall": 0.25,
+      "ordinary_pitch_recall": 0.8601694915254238,
+      "parse_failures": 0,
+      "false_fractional_on_ordinary": 9,
+      "extra_fractional_predictions": 0,
+      "predicted_fractional_events": 12,
+      "microtonal_pitch_precision": 0.25,
+      "by_alteration": {
+        "1/2": {
+          "reference": 4,
+          "pitch_correct": 2,
+          "complete_correct": 2
+        },
+        "-11/25": {
+          "reference": 8,
+          "pitch_correct": 1,
+          "complete_correct": 1
+        }
+      }
+    },
+    "source": "crnn/runs/rare_class_sampling_008/metadata.json"
+  },
+  "Zeus": {
+    "legacy_10_staff_test": {
+      "N": 248,
+      "M": 246,
+      "C": 194,
+      "S": 51,
+      "D": 3,
+      "I": 1,
+      "microtonal_reference": 12,
+      "microtonal_pitch_correct": 11,
+      "microtonal_complete_correct": 8,
+      "ordinary_reference": 236,
+      "ordinary_pitch_correct": 208,
+      "complete_note_recall": 0.782258064516129,
+      "complete_note_precision": 0.7886178861788617,
+      "complete_note_f1": 0.7854251012145749,
+      "note_error_rate": 0.2217741935483871,
+      "pitch_recall": 0.8830645161290323,
+      "microtonal_pitch_recall": 0.9166666666666666,
+      "microtonal_complete_recall": 0.6666666666666666,
+      "ordinary_pitch_recall": 0.8813559322033898,
+      "parse_failures": 0,
+      "false_fractional_on_ordinary": 13,
+      "extra_fractional_predictions": 0,
+      "predicted_fractional_events": 24,
+      "microtonal_pitch_precision": 0.4583333333333333,
+      "by_alteration": {
+        "1/2": {
+          "reference": 4,
+          "pitch_correct": 3,
+          "complete_correct": 3
+        },
+        "-11/25": {
+          "reference": 8,
+          "pitch_correct": 8,
+          "complete_correct": 5
+        }
+      }
+    },
+    "source": "zeus/runs/visual_targets_004/metadata.json"
+  }
+}

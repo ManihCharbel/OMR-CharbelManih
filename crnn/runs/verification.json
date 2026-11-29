@@ -1,0 +1,29 @@
+{
+  "arabic_adaptation_002": {
+    "source_snapshots_verified": true,
+    "selected_validation_reproduced": true,
+    "heldout_pair_hashes_unchanged": true,
+    "parent_checkpoint_unchanged": true,
+    "full_data_updates": 4000,
+    "selected_update": 3000,
+    "maximum_CNN_weight_change": 0.0
+  },
+  "arabic_replay_003": {
+    "source_snapshots_verified": true,
+    "selected_validation_reproduced": true,
+    "heldout_pair_hashes_unchanged": true,
+    "parent_checkpoint_unchanged": true,
+    "full_data_updates": 6000,
+    "selected_update": 0,
+    "maximum_CNN_weight_change": 0.0
+  },
+  "visual_adaptation_004": {
+    "source_snapshots_verified": true,
+    "selected_validation_reproduced": true,
+    "heldout_pair_hashes_unchanged": true,
+    "parent_checkpoint_unchanged": true,
+    "full_data_updates": 3000,
+    "selected_update": 0,
+    "maximum_CNN_weight_change": 0.002598904073238373
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "experiment": "controlled_continuation_007",
+  "parent": "crnn/runs/new_scan_data_006/pilot/best.pt",
+  "parent_sha256": "121d8e2601fa1286176b39ec1567883a9b1392f8d0db59ebdb299d02fcdc79f5",
+  "updates": 40000,
+  "lr": 3e-05,
+  "cnn_lr": 6e-06,
+  "seed": 41,
+  "dataset": "datasets/arabic_expansion_v3/paired_dataset",
+  "same_as_parent": [
+    "dataset",
+    "vocabulary",
+    "learning_rates",
+    "augmentation",
+    "legacy_replay_3",
+    "optimizer_reset_at_selected_checkpoint"
+  ],
+  "selection": "existing validation Arabic pitch recall first, complete F1 second, parent candidate zero; F1 >= parent F1 - .03",
+  "test_policy": "Both evaluation sets have been used before. No test errors or scores determine hyperparameters, stopping or checkpoint choice. They remain outside gradient updates. Results are exploratory, not a fresh benchmark.",
+  "purpose": "Determine whether additional updates with unchanged method improve validation-selected Arabic recognition."
+}

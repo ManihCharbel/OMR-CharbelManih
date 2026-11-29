@@ -1,0 +1,8 @@
+OMR_Lab_Transfer_Package.zip
+transfer/
+checkpoints/
+runs/
+__pycache__/
+.pytest_cache/
+tools/
+datasets/

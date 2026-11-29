@@ -1,0 +1,7 @@
+{
+  "model": "antoniorv6/smt-grandstaff",
+  "revision": "2eb5a45c29d63bdf063cd0427175f57675e7da9e",
+  "upstream_source_commit": "fdeb7c371e1614f57a041a2e77895f47ff22e619",
+  "weights_sha256": "495b5831c5a92fc75b6bf607cbe65d8a8432508177e0f76055da750d132c7be0",
+  "local_patch": "Limit positional-encoding allocation to ceil(image bounds / 16); values for used feature positions unchanged."
+}

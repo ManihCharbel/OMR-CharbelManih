@@ -1,0 +1,23 @@
+{
+  "selected": "Zeus solo26, official ayce-2026-08-03 pretrained checkpoint",
+  "architecture": "Residual CNN, two residual summed bidirectional LSTM encoder layers, Bahdanau attention and autoregressive LSTM decoder; decomposed LMX symbols. No CTC and no Transformer.",
+  "official_repo": "https://github.com/OmniOMR/zeus",
+  "official_commit": "02f2579811c4cb3a248ed59618fa6400b1774bff",
+  "paper": "https://doi.org/10.1007/978-3-031-70552-6_4",
+  "original_paper_repository": "https://github.com/ufal/olimpic-icdar24",
+  "checkpoint_url": "https://github.com/Jirka-Mayer/ijdar/releases/download/model-snapshots/ayce-2026-08-03.model.tar.gz",
+  "checkpoint_archive_sha256": "43ff26dc968d759b57385befe985b02ab7f891ee869cf399f5175c9b06028e1c",
+  "checkpoint_license": "CC BY-NC-SA; retain bundled LICENSE; source MIT",
+  "pretraining": "Official description: Dolores, OLiMPiC and OmniOMR. No SMT, CRNN or HOMR weights. Upstream pretraining overlap with local piece identities cannot be independently excluded.",
+  "tokenizer_repo": "https://github.com/OMR-Research/lmx",
+  "tokenizer_commit": "87fca1c38bda83bc032596ab00af28412f92941d",
+  "alternatives_rejected": {
+    "TrOMR": "HOMR uses TrOMR, conflicting with requested independent lineage.",
+    "OEMER": "HOMR segmentation lineage.",
+    "PrIMuS CRNN": "Already tested.",
+    "SMT": "Already tested.",
+    "LEGATO": "Independent but transformer-based and substantially larger; Zeus gives a recurrent attention and decomposed-token comparison."
+  },
+  "native_runtime": "TensorFlow2.18+legacy Keras2.18 compatibility over unchanged official source; official package targets TF2.12/Python3.10. Large original-runtime install was interrupted before any baseline/training and is not claimed as used.",
+  "preprocessing": "Official solo26 height96, antialiased TensorFlow resize, maxwidth1500, white=1; cache identical in native and GPU paths."
+}

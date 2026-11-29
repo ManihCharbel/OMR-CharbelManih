@@ -1,0 +1,202 @@
+{
+  "status": "predicted_unverified",
+  "model": "tobiashornbogen/page-omr-a1-kern",
+  "python": "3.12.16",
+  "started_at": "2026-11-06T17:37:54.605242+00:00",
+  "input_path": "/home/charbelmanih/Documents/OMR-CharbelManih/OMR-CharbelManih/data/page_omr/seed_inputs/063_left.png",
+  "input_sha256": "dc91c2c8fd93861cfdbd6a48b225fb3ff19ea9b5d9fcde1bae3085ddf3573d7b",
+  "accuracy": null,
+  "reference_xml_path": null,
+  "annotation_status": "unverified",
+  "source_commit": "e369a44a8232ddcf0ddd915f7e07b19cdcb91b61",
+  "packages": {
+    "page-omr": "1.0.0",
+    "multiprocess": "0.70.19",
+    "MarkupSafe": "3.0.3",
+    "torchvision": "0.21.0+cpu",
+    "requests": "2.34.2",
+    "aiosignal": "1.4.0",
+    "networkx": "3.7",
+    "pandas": "3.1.1",
+    "tokenizers": "0.22.2",
+    "six": "1.17.0",
+    "typing_extensions": "4.16.0",
+    "Jinja2": "3.1.6",
+    "regex": "2026.9.29",
+    "aiohttp": "3.14.5",
+    "datasets": "5.0.1",
+    "tzdata": "2026.6",
+    "PyYAML": "6.0.3",
+    "torch": "2.6.0+cpu",
+    "propcache": "0.5.4",
+    "joblib": "1.6.0",
+    "cssselect2": "0.10.1",
+    "cairocffi": "1.7.1",
+    "cloudpickle": "3.1.2",
+    "idna": "3.20",
+    "kiwisolver": "1.5.1",
+    "anyio": "4.16.0",
+    "contourpy": "1.4.0",
+    "cffi": "2.1.1",
+    "dill": "0.4.1",
+    "tqdm": "4.70.1",
+    "multidict": "7.2.1",
+    "fonttools": "4.68.0",
+    "pyparsing": "3.3.3",
+    "RapidFuzz": "3.14.6",
+    "CairoSVG": "2.9.1",
+    "mcr-metric": "1.1.0",
+    "braceexpand": "0.1.7",
+    "transformers": "4.57.3",
+    "chardet": "7.7.0",
+    "matplotlib": "3.11.2",
+    "pillow": "13.0.0",
+    "charset-normalizer": "3.5.2",
+    "more-itertools": "11.2.1",
+    "filelock": "4.2.4",
+    "aiohappyeyeballs": "2.7.1",
+    "webdataset": "1.0.2",
+    "sympy": "1.13.1",
+    "fsspec": "2026.6.0",
+    "frozenlist": "1.8.0",
+    "webcolors": "25.10.0",
+    "pyarrow": "26.0.1",
+    "defusedxml": "0.7.1",
+    "httpx": "0.28.1",
+    "xxhash": "4.0.2",
+    "Levenshtein": "0.27.5",
+    "safetensors": "0.8.0",
+    "httpcore": "1.0.9",
+    "certifi": "2026.10.23",
+    "urllib3": "2.8.0",
+    "verovio": "6.4.1",
+    "mpmath": "1.3.0",
+    "cycler": "0.12.1",
+    "numpy": "2.5.4",
+    "jsonpickle": "4.1.4",
+    "packaging": "26.3",
+    "h11": "0.16.0",
+    "yarl": "1.25.1",
+    "python-dateutil": "4.0.0",
+    "converter21": "4.0.2",
+    "huggingface_hub": "0.36.2",
+    "tinycss2": "1.5.1",
+    "pycparser": "3.12",
+    "setuptools": "78.1.0",
+    "attrs": "26.1.0",
+    "hf-xet": "1.8.0",
+    "webencodings": "0.6.1",
+    "music21": "10.5.2",
+    "zss": "1.2.0"
+  },
+  "crop_provenance": {
+    "source_image": "data/original/the-collection-of-classical-music-in-the-arab-world-00063.png",
+    "source_sha256": "3cc0062ac1ed85c0852f58d8c7eab077b12de36407d2a7de5554bc4eddbdfb98",
+    "crop_box": [
+      0,
+      330,
+      3540,
+      5053
+    ],
+    "page_id": "063_left",
+    "crop_review_status": "contact_sheet_screened_boundary_review_pending"
+  },
+  "device": "cpu",
+  "torch_cuda_version": null,
+  "checkpoint_snapshot": "7288d08f80ea652f0368b2ec8bfea0ca87dbdcb6",
+  "checkpoint_files": {
+    "tokenizer_kern_bpe_a1.json": {
+      "bytes": 258692,
+      "sha256": "a10901fb9d3e64557ccf3c1e7f14a36c224b2eedbbd27afd1ff1edb2fa5e8f3f"
+    },
+    "download_manifest.json": {
+      "bytes": 996,
+      "sha256": "b1bd82e3e9afecf92a8c28874a8e54ad92ee5b0cbd9e5f5d3c884477c4b615fb"
+    },
+    "config.yaml": {
+      "bytes": 9693,
+      "sha256": "0aaaf9ded07e22987ecae0e9ffc95295c3aed60cabd417ef9419b5027722e8f6"
+    },
+    "omr_model.pt": {
+      "bytes": 737110539,
+      "sha256": "4d18332641f8e5798aefb9609a69da5c9bbd704c55246726a05e6562d2a57dbe"
+    }
+  },
+  "checkpoint_load": "strict_all_keys_matched",
+  "parameter_count": 184233216,
+  "input_size": [
+    3540,
+    4723
+  ],
+  "processed_tensor_shape": [
+    1,
+    3,
+    728,
+    518
+  ],
+  "settings": {
+    "max_length": 3072,
+    "num_beams": 1,
+    "repetition_penalty": 1.0,
+    "precision": "fp32",
+    "seed": 0
+  },
+  "inference_seconds": 20.212410569976782,
+  "token_count_including_special": 669,
+  "ended_with_eos": true,
+  "generation_limit_reached": false,
+  "postprocessing_changed_output": false,
+  "repair_changed_output": true,
+  "render_raw": {
+    "status": "rendered_unverified",
+    "renderer": "verovio",
+    "version": "6.4.1-fbe8f46",
+    "options": {
+      "pageWidth": 2100,
+      "pageHeight": 2970,
+      "scale": 40,
+      "xmlIdSeed": 1
+    },
+    "raster_scale": 3,
+    "pages": [
+      "page_001.png"
+    ],
+    "log": "",
+    "evaluation_unit": "complete_score_page_group"
+  },
+  "render_repaired": {
+    "status": "rendered_unverified",
+    "renderer": "verovio",
+    "version": "6.4.1-fbe8f46",
+    "options": {
+      "pageWidth": 2100,
+      "pageHeight": 2970,
+      "scale": 40,
+      "xmlIdSeed": 1
+    },
+    "raster_scale": 3,
+    "pages": [
+      "page_001.png"
+    ],
+    "log": "",
+    "evaluation_unit": "complete_score_page_group"
+  },
+  "musicxml_export": {
+    "status": "exported_unverified",
+    "source": "prediction_repaired.krn",
+    "pitched_note_events": 250,
+    "alterations": [
+      "-1",
+      "0",
+      "1",
+      "2"
+    ],
+    "measures": 59,
+    "software_versions": {
+      "music21": "10.5.2",
+      "converter21": "4.0.2",
+      "zss": "1.2.0"
+    }
+  },
+  "elapsed_seconds": 25.604754717001924
+}

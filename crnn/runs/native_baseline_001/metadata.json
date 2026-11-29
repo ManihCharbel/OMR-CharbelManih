@@ -1,0 +1,98 @@
+{
+  "model": "OMR-Research/tf-end-to-end semantic PrIMuS CNN-BiLSTM-CTC",
+  "upstream": "https://github.com/OMR-Research/tf-end-to-end",
+  "source_commit": "3c93ceaad2629ab34ee33499c32d9217a4e17ee4",
+  "checkpoint_url": "https://grfia.dlsi.ua.es/primus/models/PrIMuS/Semantic-Model.zip",
+  "archive_sha256": "a9fcf9a125fa90ac7301d580fcf47662241a97b9bf7db2d4133ff269a6c4f64d",
+  "checkpoint_files": {
+    "semantic_model.data-00000-of-00001": "9fb9a886434dea1d576217a2484cc2514782b4326ab43e421e96addf7f5ca309",
+    "semantic_model.index": "18cec610b099757d2137fb4e1e73bcbe8879c460e34a274a968a477bdc0756ee",
+    "semantic_model.meta": "c124e325dacaae5a4eeacbaccf5dad11d7c0bab385673c36f64ca3956be31ed8"
+  },
+  "vocabulary_sha256": "e842a16930400c012186ead4c30142203f743ba91e2abf4d8461ee9577c28b86",
+  "height": 128,
+  "width_reduction": 16,
+  "vocabulary_size": 1781,
+  "tensorflow": "2.18.0",
+  "native_sanity_exact": false,
+  "results": {
+    "validation": {
+      "N": 187,
+      "M": 180,
+      "C": 107,
+      "S": 72,
+      "D": 8,
+      "I": 1,
+      "microtonal_reference": 8,
+      "microtonal_pitch_correct": 0,
+      "microtonal_complete_correct": 0,
+      "ordinary_reference": 179,
+      "ordinary_pitch_correct": 141,
+      "complete_note_recall": 0.5721925133689839,
+      "complete_note_precision": 0.5944444444444444,
+      "complete_note_f1": 0.5831062670299727,
+      "note_error_rate": 0.43315508021390375,
+      "pitch_recall": 0.7540106951871658,
+      "microtonal_pitch_recall": 0.0,
+      "microtonal_complete_recall": 0.0,
+      "ordinary_pitch_recall": 0.7877094972067039,
+      "parse_failures": 0,
+      "false_fractional_on_ordinary": 0,
+      "extra_fractional_predictions": 0,
+      "predicted_fractional_events": 0,
+      "microtonal_pitch_precision": null,
+      "by_alteration": {
+        "1/2": {
+          "reference": 3,
+          "pitch_correct": 0,
+          "complete_correct": 0
+        },
+        "-11/25": {
+          "reference": 5,
+          "pitch_correct": 0,
+          "complete_correct": 0
+        }
+      }
+    },
+    "test": {
+      "N": 248,
+      "M": 239,
+      "C": 152,
+      "S": 87,
+      "D": 9,
+      "I": 0,
+      "microtonal_reference": 12,
+      "microtonal_pitch_correct": 0,
+      "microtonal_complete_correct": 0,
+      "ordinary_reference": 236,
+      "ordinary_pitch_correct": 188,
+      "complete_note_recall": 0.6129032258064516,
+      "complete_note_precision": 0.6359832635983264,
+      "complete_note_f1": 0.6242299794661191,
+      "note_error_rate": 0.3870967741935484,
+      "pitch_recall": 0.7580645161290323,
+      "microtonal_pitch_recall": 0.0,
+      "microtonal_complete_recall": 0.0,
+      "ordinary_pitch_recall": 0.7966101694915254,
+      "parse_failures": 0,
+      "false_fractional_on_ordinary": 0,
+      "extra_fractional_predictions": 0,
+      "predicted_fractional_events": 0,
+      "microtonal_pitch_precision": null,
+      "by_alteration": {
+        "1/2": {
+          "reference": 4,
+          "pitch_correct": 0,
+          "complete_correct": 0
+        },
+        "-11/25": {
+          "reference": 8,
+          "pitch_correct": 0,
+          "complete_correct": 0
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 3.589741268002399,
+  "trained": false
+}

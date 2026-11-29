@@ -1,0 +1,6 @@
+{
+  "command": ".venv-smt/bin/python -m pytest crnn/test_contract.py crnn/test_scan_dataset.py -q",
+  "result": "13 passed in 1.89s",
+  "training_source_sha256": "19e1454900a1983f285e5139a3ce64e180cb12f955f34fca60a7e1f44596785c",
+  "scope": "Fractional encoding, scoring, export, augmentation, rare-class sampling and source assignments"
+}

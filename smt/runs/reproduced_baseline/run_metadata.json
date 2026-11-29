@@ -1,0 +1,30 @@
+{
+  "started_utc": "2026-11-11T10:10:17.764590+00:00",
+  "model": "antoniorv6/smt-grandstaff",
+  "revision": "2eb5a45c29d63bdf063cd0427175f57675e7da9e",
+  "source_commit": "fdeb7c371e1614f57a041a2e77895f47ff22e619",
+  "preprocessing": "staff_spacing_9_top_57",
+  "split": "test",
+  "decoding": "greedy, maximum 512 output tokens",
+  "python": "3.12.14",
+  "reference_status": "unverified synthetic labels",
+  "training_performed": false,
+  "evaluation_scope": "Pitched note events, exact written pitch and duration; grace duration zero; no repeat expansion.",
+  "failure_policy": "Unusable/truncated output: score as empty prediction (all reference notes deleted); preserve status and logs.",
+  "test_caveat": "Exploratory pilot: two test images were inspected during setup; not a pristine benchmark.",
+  "finished_utc": "2026-11-11T10:13:57.543510+00:00",
+  "fingerprints": {
+    "00012_R_s03": "ed00dae75e6f7c1ec602896c80d1640197959d830cfb2157513c9289b4092c07",
+    "00012_R_s09": "967fdcde2af1a3c5be0097baf9ed73048cd41ef2dad83b3e4146dd248a3eb395",
+    "00012_R_s10": "ed131fc9683d209a51a113ba9f644e255d1fdfb0646ddfae696c47be3e5ace79",
+    "00017_R_s10": "ab0d714b1faaa6e551536111136310915ead76be2e22b3260fb3631c8f04c65a",
+    "00019_R_s01": "62fc33051c666e79158fd19ff98a349b0442e0252d4aad5c8d857fb77dfcc6f4",
+    "00019_R_s04": "06cbab6b72d9649fcf752facdf496bfded1376c7c8576da4281465c738484e35",
+    "00019_R_s06": "449f2f6a46cc83e3bc0aad6838b64d7b760c050c9c58cf907bc03cffadeeb9d9",
+    "00019_R_s08": "809a3fbbf5d986ae373644ac292b132180bdb4417b6dd083c21710565bb19781",
+    "00019_R_s12": "16d9082a0dfc8e479c11f4142aa2cd331301708246570aee6b52ff33ce184fa6",
+    "00073_R_s06": "a522799979387396f4d1c806286e21290eac98ee65280a52532f6df53e641485"
+  },
+  "executed_model_location": "work/smt_checkpoint",
+  "publication_note": "Paths in result tables normalized for the repository; raw outputs and scores preserved."
+}

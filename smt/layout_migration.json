@@ -1,0 +1,12 @@
+{
+  "source": "experiments/smt",
+  "destination": "smt",
+  "datasets": "datasets",
+  "legacy_pairs": "datasets/legacy_44",
+  "compatibility_aliases": [
+    "experiments/smt -> ../smt",
+    "smt/datasets -> ../datasets",
+    "smt/transfer/OMR-CharbelManih/data/staff_dataset -> datasets/legacy_44"
+  ],
+  "preservation": "Files moved without rewriting historical results, checkpoints, source snapshots or dataset archives."
+}

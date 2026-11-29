@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+artifacts/
+third_party/
+/data/
+.venv-page-omr/
+.python-runtimes/
+.model-cache/
+.venv-smt/
+
+/datasets/
+.venv-crnn/
+.venv-zeus/

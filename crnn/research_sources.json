@@ -1,0 +1,21 @@
+{
+  "selected": {
+    "repository": "https://github.com/OMR-Research/tf-end-to-end",
+    "commit": "3c93ceaad2629ab34ee33499c32d9217a4e17ee4",
+    "paper": "https://doi.org/10.3390/app8040606",
+    "title": "End-to-End Neural Optical Music Recognition of Monophonic Scores",
+    "authors": ["Jorge Calvo-Zaragoza", "David Rizo"],
+    "year": 2018,
+    "architecture": "four convolutional blocks plus two-layer forward/backward recurrent stacks with CTC",
+    "pretraining": "PrIMuS semantic model; authors' published checkpoint, one cross-validation fold",
+    "checkpoint_url": "https://grfia.dlsi.ua.es/primus/models/PrIMuS/Semantic-Model.zip",
+    "archive_sha256": "a9fcf9a125fa90ac7301d580fcf47662241a97b9bf7db2d4133ff269a6c4f64d",
+    "reason": "Independent of SMT/HOMR, different recurrent/CTC decoding method, published pretrained weights and training source; monophonic scope fits the shared staff benchmark."
+  },
+  "alternatives_considered": [
+    {"repository":"https://github.com/BreezeWhite/oemer", "reason_not_selected":"HOMR explicitly develops this lineage; insufficient independence for the user's request."},
+    {"repository":"https://github.com/NetEase/Polyphonic-TrOMR", "reason_not_selected":"Another transformer architecture; the recurrent CTC approach provides a clearer methodological contrast and released training source."}
+  ],
+  "searched_on": "2026-11-17",
+  "policy": "Run and report untouched baseline before any adaptation; no imported SMT/HOMR weights or encoders. Only data and strict event-scoring contract are shared."
+}

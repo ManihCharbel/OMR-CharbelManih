@@ -1,0 +1,4 @@
+{
+  "native_baseline_failed_sanity_000": "Strict sanity gate rejected only a missing final barline; all official example pitched events matched. Original outputs retained and the sole accepted discrepancy explicitly recorded.",
+  "arabic_adaptation_001": "Setup failed before optimization on a validation-only meter token. Fixed by reserving a general meter inventory and preventing held-out tokens from controlling vocabulary construction. No trained model from this attempt."
+}

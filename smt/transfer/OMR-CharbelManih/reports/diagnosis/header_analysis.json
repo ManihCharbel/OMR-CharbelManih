@@ -1,0 +1,72 @@
+[
+  {
+    "id": "00012_R_s03",
+    "reference_fifths": "-2",
+    "reference_meter": "8/8",
+    "predicted_key": "*k[b-e-]",
+    "predicted_meter": "9/8"
+  },
+  {
+    "id": "00012_R_s09",
+    "reference_fifths": "-4",
+    "reference_meter": "8/8",
+    "predicted_key": "*k[b-e-a-d-]",
+    "predicted_meter": "2/2"
+  },
+  {
+    "id": "00012_R_s10",
+    "reference_fifths": "-4",
+    "reference_meter": "8/8",
+    "predicted_key": "*k[b-e-a-d-]",
+    "predicted_meter": "3/8"
+  },
+  {
+    "id": "00017_R_s10",
+    "reference_fifths": "-4",
+    "reference_meter": null,
+    "predicted_key": "*k[b-e-a-d-]",
+    "predicted_meter": "4/4"
+  },
+  {
+    "id": "00019_R_s01",
+    "reference_fifths": "-2",
+    "reference_meter": "3/4",
+    "predicted_key": "*k[b-e-]",
+    "predicted_meter": "3/4"
+  },
+  {
+    "id": "00019_R_s04",
+    "reference_fifths": "-2",
+    "reference_meter": "15/16",
+    "predicted_key": "*k[b-e-]",
+    "predicted_meter": "9/16"
+  },
+  {
+    "id": "00019_R_s06",
+    "reference_fifths": "-2",
+    "reference_meter": "15/16",
+    "predicted_key": "*k[b-e-]",
+    "predicted_meter": "9/8"
+  },
+  {
+    "id": "00019_R_s08",
+    "reference_fifths": "-2",
+    "reference_meter": "15/16",
+    "predicted_key": "*k[b-e-]",
+    "predicted_meter": "9/8"
+  },
+  {
+    "id": "00019_R_s12",
+    "reference_fifths": "-2",
+    "reference_meter": "15/16",
+    "predicted_key": "*k[b-e-]",
+    "predicted_meter": "12/8"
+  },
+  {
+    "id": "00073_R_s06",
+    "reference_fifths": "1",
+    "reference_meter": "12/16",
+    "predicted_key": "*k[f#c#]",
+    "predicted_meter": "9/8"
+  }
+]

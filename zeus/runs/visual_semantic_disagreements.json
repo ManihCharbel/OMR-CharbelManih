@@ -1,0 +1,589 @@
+{
+  "cases": 21,
+  "events": 29,
+  "records": [
+    {
+      "id": "00025_L_s07",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 13,
+          "reference": [
+            "E",
+            5,
+            "-11/25",
+            "1/2"
+          ],
+          "visual_decode": [
+            "E",
+            5,
+            "0",
+            "1/2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00068_L_s03",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 4,
+          "reference": [
+            "A",
+            4,
+            "-1",
+            "0"
+          ],
+          "visual_decode": [
+            "A",
+            4,
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "036_right_staff02_c3v1",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 17,
+          "reference": [
+            "F",
+            4,
+            "0",
+            "3/4"
+          ],
+          "visual_decode": [
+            "F",
+            4,
+            "-11/25",
+            "3/4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "036_right_staff02_c3v2",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 8,
+          "reference": [
+            "G",
+            4,
+            "0",
+            "1/4"
+          ],
+          "visual_decode": [
+            "G",
+            4,
+            "1/2",
+            "1/4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "038_right_staff01_c3v1",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 5,
+          "reference": [
+            "F",
+            4,
+            "0",
+            "1"
+          ],
+          "visual_decode": [
+            "F",
+            4,
+            "-11/25",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "041_left_staff01_c3v0",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 7,
+          "reference": [
+            "A",
+            4,
+            "0",
+            "1/8"
+          ],
+          "visual_decode": [
+            "A",
+            4,
+            "-11/25",
+            "1/8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "041_left_staff01_c3v3",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 3,
+          "reference": [
+            "D",
+            5,
+            "0",
+            "1"
+          ],
+          "visual_decode": [
+            "D",
+            5,
+            "1/2",
+            "1"
+          ]
+        },
+        {
+          "index": 7,
+          "reference": [
+            "D",
+            5,
+            "0",
+            "1/4"
+          ],
+          "visual_decode": [
+            "D",
+            5,
+            "1/2",
+            "1/4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "043_left_staff01_c3v0",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 8,
+          "reference": [
+            "C",
+            4,
+            "0",
+            "1/4"
+          ],
+          "visual_decode": [
+            "C",
+            4,
+            "-11/25",
+            "1/4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "053_left_staff01_c3v1",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 19,
+          "reference": [
+            "A",
+            4,
+            "0",
+            "1"
+          ],
+          "visual_decode": [
+            "A",
+            4,
+            "-11/25",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "053_left_staff02_c3v3",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 3,
+          "reference": [
+            "C",
+            4,
+            "0",
+            "1"
+          ],
+          "visual_decode": [
+            "C",
+            4,
+            "-11/25",
+            "1"
+          ]
+        },
+        {
+          "index": 5,
+          "reference": [
+            "C",
+            4,
+            "0",
+            "1/4"
+          ],
+          "visual_decode": [
+            "C",
+            4,
+            "-11/25",
+            "1/4"
+          ]
+        },
+        {
+          "index": 7,
+          "reference": [
+            "C",
+            4,
+            "0",
+            "1/4"
+          ],
+          "visual_decode": [
+            "C",
+            4,
+            "-11/25",
+            "1/4"
+          ]
+        },
+        {
+          "index": 13,
+          "reference": [
+            "D",
+            5,
+            "0",
+            "1/2"
+          ],
+          "visual_decode": [
+            "D",
+            5,
+            "1/2",
+            "1/2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "054_left_staff01_c3v2",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 13,
+          "reference": [
+            "D",
+            4,
+            "0",
+            "1/4"
+          ],
+          "visual_decode": [
+            "D",
+            4,
+            "1/2",
+            "1/4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "054_left_staff01_c3v3",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 4,
+          "reference": [
+            "C",
+            4,
+            "0",
+            "1/8"
+          ],
+          "visual_decode": [
+            "C",
+            4,
+            "-11/25",
+            "1/8"
+          ]
+        },
+        {
+          "index": 7,
+          "reference": [
+            "C",
+            4,
+            "0",
+            "1/4"
+          ],
+          "visual_decode": [
+            "C",
+            4,
+            "-11/25",
+            "1/4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "054_left_staff02_c3v1",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 18,
+          "reference": [
+            "C",
+            4,
+            "0",
+            "1/8"
+          ],
+          "visual_decode": [
+            "C",
+            4,
+            "-11/25",
+            "1/8"
+          ]
+        },
+        {
+          "index": 20,
+          "reference": [
+            "C",
+            4,
+            "0",
+            "1/8"
+          ],
+          "visual_decode": [
+            "C",
+            4,
+            "-11/25",
+            "1/8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "054_left_staff02_c3v2",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 3,
+          "reference": [
+            "C",
+            4,
+            "0",
+            "1/8"
+          ],
+          "visual_decode": [
+            "C",
+            4,
+            "-11/25",
+            "1/8"
+          ]
+        },
+        {
+          "index": 8,
+          "reference": [
+            "D",
+            4,
+            "0",
+            "1/4"
+          ],
+          "visual_decode": [
+            "D",
+            4,
+            "1/2",
+            "1/4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "068_left_staff01_c3v1",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 5,
+          "reference": [
+            "A",
+            4,
+            "0",
+            "1"
+          ],
+          "visual_decode": [
+            "A",
+            4,
+            "-11/25",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "068_left_staff01_c3v3",
+      "cohort": "main",
+      "split": "train",
+      "events": [
+        {
+          "index": 5,
+          "reference": [
+            "C",
+            4,
+            "0",
+            "1/4"
+          ],
+          "visual_decode": [
+            "C",
+            4,
+            "-11/25",
+            "1/4"
+          ]
+        },
+        {
+          "index": 8,
+          "reference": [
+            "C",
+            4,
+            "0",
+            "3/4"
+          ],
+          "visual_decode": [
+            "C",
+            4,
+            "-11/25",
+            "3/4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00047_R_s06",
+      "cohort": "main",
+      "split": "validation",
+      "events": [
+        {
+          "index": 8,
+          "reference": [
+            "F",
+            4,
+            "0",
+            "0"
+          ],
+          "visual_decode": [
+            "F",
+            4,
+            "1/2",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "059_left_staff01_c3v1",
+      "cohort": "source_synthetic",
+      "split": "test",
+      "events": [
+        {
+          "index": 18,
+          "reference": [
+            "G",
+            4,
+            "0",
+            "1/8"
+          ],
+          "visual_decode": [
+            "G",
+            4,
+            "-11/25",
+            "1/8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "059_left_staff02_c3v3",
+      "cohort": "source_synthetic",
+      "split": "test",
+      "events": [
+        {
+          "index": 19,
+          "reference": [
+            "D",
+            4,
+            "0",
+            "1/4"
+          ],
+          "visual_decode": [
+            "D",
+            4,
+            "-11/25",
+            "1/4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "062_right_staff01_c3v1",
+      "cohort": "source_synthetic",
+      "split": "test",
+      "events": [
+        {
+          "index": 18,
+          "reference": [
+            "C",
+            5,
+            "0",
+            "1/8"
+          ],
+          "visual_decode": [
+            "C",
+            5,
+            "1/2",
+            "1/8"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "062_right_staff02_c3v0",
+      "cohort": "source_synthetic",
+      "split": "test",
+      "events": [
+        {
+          "index": 8,
+          "reference": [
+            "B",
+            4,
+            "0",
+            "1/4"
+          ],
+          "visual_decode": [
+            "B",
+            4,
+            "-11/25",
+            "1/4"
+          ]
+        }
+      ]
+    }
+  ],
+  "interpretation": "Glyph-based accidental carry does not reproduce these stored semantic pitches. Preserved references; no silent correction. Plus one initially unsupported meter beats20, now exactly representable."
+}

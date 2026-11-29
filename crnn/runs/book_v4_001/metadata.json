@@ -1,0 +1,22 @@
+{
+  "args": {
+    "model": "crnn",
+    "epochs": 5,
+    "batch_size": 12,
+    "run": "book_v4_001"
+  },
+  "native": "/home/charbelmanih/Documents/OMR-CharbelManih/OMR-CharbelManih/crnn/checkpoints/pretrained_torch.pt",
+  "parent": "/home/charbelmanih/Documents/OMR-CharbelManih/OMR-CharbelManih/crnn/runs/rare_class_sampling_008/pilot/best.pt",
+  "native_identity": "67e93ce06927aa209425690401e9b89581e44f9ac1f3de637bd242c8f629d468",
+  "parent_identity": "e8a7efabe0401ca162a8097f42f5659126756a01a56815802b1daad35582e7f3",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.6.0+cu124",
+  "seed": 53,
+  "corpus_sha256": "3776ce95385af5a0f741589bf323166e26934960e144fc46acda58a210f0478c",
+  "split_plan_sha256": "5df735846190b8e4a3e42112dcb6912849499495aaa00778fae69ceb9bded500",
+  "selection": "Full V4 validation decoded complete-note F1, then Arabic exact note recall, then Arabic pitch precision. Parent eligible.",
+  "history": [],
+  "attempted_updates": 0,
+  "selected_epoch": 0,
+  "status": "started"
+}

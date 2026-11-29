@@ -1,0 +1,29 @@
+{
+  "args": {
+    "model": "smt",
+    "epochs": 5,
+    "batch_size": 8,
+    "run": "book_v4_001"
+  },
+  "native": "/home/charbelmanih/Documents/OMR-CharbelManih/OMR-CharbelManih/smt/checkpoints/original",
+  "parent": "/home/charbelmanih/Documents/OMR-CharbelManih/OMR-CharbelManih/smt/runs/gpu_arabic_expansion_002/pilot/best",
+  "native_identity": {
+    "config.json": "de430bd1c38063fd002b93eab623fc467527d5f1167bb4ded067637dbe32d961",
+    "model.safetensors": "495b5831c5a92fc75b6bf607cbe65d8a8432508177e0f76055da750d132c7be0"
+  },
+  "parent_identity": {
+    "checkpoint_identity.json": "30399c99cbdf153f0210e8806a0a54cb8709348e3e8a219a2466afcab654da91",
+    "config.json": "58b07a799cc09689791ff0f9fea24275a9b1c3767b329753afbcfa4063e612de",
+    "model.safetensors": "b7d51ba1ee87e644588ca7c0fdf5b55f729c8506aed58e4afd2e1250540a918a"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.6.0+cu124",
+  "seed": 53,
+  "corpus_sha256": "3776ce95385af5a0f741589bf323166e26934960e144fc46acda58a210f0478c",
+  "split_plan_sha256": "5df735846190b8e4a3e42112dcb6912849499495aaa00778fae69ceb9bded500",
+  "selection": "Full V4 validation decoded complete-note F1, then Arabic exact note recall, then Arabic pitch precision. Parent eligible.",
+  "history": [],
+  "attempted_updates": 0,
+  "selected_epoch": 0,
+  "status": "started"
+}

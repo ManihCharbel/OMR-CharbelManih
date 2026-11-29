@@ -1,0 +1,42 @@
+{
+  "smt/runs": {
+    "smt/runs/cpu_overfit_001/metadata.json": "b5e1132e09b8bc0357ff9460c5e2504efb33a351cd9ec66fcc2c000eaba5c246",
+    "smt/runs/cpu_overfit_002/metadata.json": "3aedc8b82d120115a0618d1cb279203d9baf71b984bb6a7a153b59583245c19f",
+    "smt/runs/cpu_pilot_001/metadata.json": "928dbb5e0c877a00dc710c8b54858f977c8c8eac1aba945ddcf2be6f39b8909d",
+    "smt/runs/cpu_related_001/metadata.json": "4b9af181c9ac81bfb705e7188f0289342467e9ae8f3182842c37efac6bb435c6",
+    "smt/runs/fresh_baseline/run_metadata.json": "a931cafcab26529753a571b18846c1c93defffcd46534fc33c460688a9005f66",
+    "smt/runs/gpu_arabic_expansion_001/metadata.json": "3ae6adcfff3ddc9eab78f76f71c1d069c772b6897eda8d6f1aa417ea501b1eae",
+    "smt/runs/gpu_arabic_expansion_002/metadata.json": "debcffa3ca2bd8ac4e6201897aa2299eb2b5dc1bb2cfa6db597a819e22c66e43",
+    "smt/runs/gpu_continuation_001/metadata.json": "79ae80b9694f8abb8bde729e1fa809a844a5189e62195379c959ad6b8a9a0318",
+    "smt/runs/gpu_pilot_001/metadata.json": "db144c1ebc9e910f9b6bd1df2dd3180536157aec166d3d0e24ed6bd7c6f77061",
+    "smt/runs/reproduced_baseline/run_metadata.json": "9aecb5e7ac1c9aa61a74efc97186caa8d3f41d8e56d8c8e4e9a3e98c2248166f"
+  },
+  "crnn/runs": {
+    "crnn/runs/arabic_adaptation_002/metadata.json": "c6db888860d8724e28c26995beab1ca148d7a4b2e7cd97dc9fe71c6fe11ddcdd",
+    "crnn/runs/arabic_replay_003/metadata.json": "84a71cd6e9c338e7e5a35b11824cdf0ab4dfcdbbd3ad71288d938df7b8c8d939",
+    "crnn/runs/augmented_arabic_005/metadata.json": "bc0c472b7689a58363db4e86bd58930568f64026c151067a707cc4d59a292790",
+    "crnn/runs/long_continuation_007/metadata.json": "9ad0ac1128b51c7ed6b1a23f015788433bfeb3f9aabfc88e7f10d3501c70efa2",
+    "crnn/runs/native_baseline_001/metadata.json": "2d05bb4008e3bf8948c1b93900fe689dbf41ccfcf072439cca92ded47713ba2c",
+    "crnn/runs/new_scan_data_006/metadata.json": "c64b44153b300d1c085fec3439fbc0c19502634586fa2c1dec9ca570d0eb6099",
+    "crnn/runs/rare_class_sampling_008/metadata.json": "6cfa65083b50b8208722f087756ca654d74853ca5a41634a37aa69808676d72c",
+    "crnn/runs/visual_adaptation_004/metadata.json": "20f9ec2310b0e27f654685df413f2d2ceede49f52921e8a995daa060d58b3066"
+  },
+  "zeus/runs": {
+    "zeus/runs/arabic_adaptation_002/metadata.json": "99f57924f7f804941ec9fef53ae9e270cb07c642156a95ce46583047c0ab3589",
+    "zeus/runs/native_baseline_001/metadata.json": "56f877a40af9d4998ee219cd1b4f0417e7d232eaaa46d5c0ad9ddf0d7a207dbe",
+    "zeus/runs/visual_adaptation_003/metadata.json": "928570505aa836f8960647306005992d2428610c740f2cd496be942da97d7f1a",
+    "zeus/runs/visual_targets_004/metadata.json": "9e23e64e539e31fd3451696129b26037544ffc82e26a177a626ef088ba7c1bae"
+  },
+  "data/page_omr": {
+    "data/page_omr/roundtrip_microtonal_01/run_metadata.json": "341d33700cb5e2f6197fd846684605ea8fa70371ce2e6e22e4d3b0841f90ac03",
+    "data/page_omr/roundtrip_microtonal_02/run_metadata.json": "49b5c08360468cda17cbd7d00420acd0294ceb7f6daf78b5da9676d439bc70aa",
+    "data/page_omr/run_001/run_metadata.json": "3449850576d71eaf7d59e4854b3a1aa0f70e8c55925ae81e47b1eb8fd61aba3c",
+    "data/page_omr/seed_063_left/run_metadata.json": "95169ae25dbaa8d8e7824062bd87195e7bbf461983f0a8bb1160f809ee61a4d6",
+    "data/page_omr/seed_078_right/run_metadata.json": "4b426fb6c53d152e69fecd2cdd8e413e03c9d04c3ba3931a468842b2ae72c7e6"
+  },
+  "artifacts/pilot": {
+    "artifacts/pilot/run_20261106T162907196517Z/run_metadata.json": "38609dac3041eb129eee0a225fd073723a7e08b8b802006211c1f62842f5f672",
+    "artifacts/pilot/run_20261106T162951120232Z/run_metadata.json": "227e65f4f94771174d2d0cdc9dce32ab9190c81a1c48f778a48358a5aa6a5d32",
+    "artifacts/pilot/run_20261106T163306993817Z/run_metadata.json": "b4e7feae61399fcd9c2a5e985dcfdba1eb24c19db9a1df5a545d537201f526bb"
+  }
+}

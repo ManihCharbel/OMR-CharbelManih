@@ -1,0 +1,139 @@
+{
+  "status": "completed",
+  "native_tf_version": "2.18.0",
+  "legacy_keras": "2.18.0",
+  "checkpoint": "/home/charbelmanih/Documents/OMR-CharbelManih/OMR-CharbelManih/zeus/checkpoints/ayce-2026-08-03.model",
+  "checkpoint_sha256": "186f363a54b8bf264f01c649532ce6a8a8822552f3d658538d77998e98df326e",
+  "archive_sha256": "43ff26dc968d759b57385befe985b02ab7f891ee869cf399f5175c9b06028e1c",
+  "architecture": {
+    "name": "solo26",
+    "height": 96,
+    "cnn_dim": 32,
+    "cnn_resblocks": 2,
+    "cnn_stages": 3,
+    "rnn_dim": 192,
+    "rnn_layers": 2,
+    "rnn_layers_decoder": 1,
+    "timestep_width": 16,
+    "dropout": 0.2
+  },
+  "results": {
+    "main_validation": {
+      "N": 187,
+      "M": 180,
+      "C": 132,
+      "S": 46,
+      "D": 9,
+      "I": 2,
+      "microtonal_reference": 8,
+      "microtonal_pitch_correct": 0,
+      "microtonal_complete_correct": 0,
+      "ordinary_reference": 179,
+      "ordinary_pitch_correct": 156,
+      "complete_note_recall": 0.7058823529411765,
+      "complete_note_precision": 0.7333333333333333,
+      "complete_note_f1": 0.7193460490463215,
+      "note_error_rate": 0.3048128342245989,
+      "pitch_recall": 0.8342245989304813,
+      "microtonal_pitch_recall": 0.0,
+      "microtonal_complete_recall": 0.0,
+      "ordinary_pitch_recall": 0.8715083798882681,
+      "parse_failures": 0,
+      "false_fractional_on_ordinary": 0,
+      "extra_fractional_predictions": 0,
+      "predicted_fractional_events": 0,
+      "microtonal_pitch_precision": null,
+      "by_alteration": {
+        "1/2": {
+          "reference": 3,
+          "pitch_correct": 0,
+          "complete_correct": 0
+        },
+        "-11/25": {
+          "reference": 5,
+          "pitch_correct": 0,
+          "complete_correct": 0
+        }
+      }
+    },
+    "main_test": {
+      "N": 248,
+      "M": 245,
+      "C": 184,
+      "S": 55,
+      "D": 9,
+      "I": 6,
+      "microtonal_reference": 12,
+      "microtonal_pitch_correct": 0,
+      "microtonal_complete_correct": 0,
+      "ordinary_reference": 236,
+      "ordinary_pitch_correct": 211,
+      "complete_note_recall": 0.7419354838709677,
+      "complete_note_precision": 0.7510204081632653,
+      "complete_note_f1": 0.7464503042596349,
+      "note_error_rate": 0.28225806451612906,
+      "pitch_recall": 0.8508064516129032,
+      "microtonal_pitch_recall": 0.0,
+      "microtonal_complete_recall": 0.0,
+      "ordinary_pitch_recall": 0.8940677966101694,
+      "parse_failures": 0,
+      "false_fractional_on_ordinary": 0,
+      "extra_fractional_predictions": 0,
+      "predicted_fractional_events": 0,
+      "microtonal_pitch_precision": null,
+      "by_alteration": {
+        "1/2": {
+          "reference": 4,
+          "pitch_correct": 0,
+          "complete_correct": 0
+        },
+        "-11/25": {
+          "reference": 8,
+          "pitch_correct": 0,
+          "complete_correct": 0
+        }
+      }
+    },
+    "source_synthetic_test": {
+      "N": 384,
+      "M": 371,
+      "C": 124,
+      "S": 239,
+      "D": 21,
+      "I": 8,
+      "microtonal_reference": 64,
+      "microtonal_pitch_correct": 0,
+      "microtonal_complete_correct": 0,
+      "ordinary_reference": 320,
+      "ordinary_pitch_correct": 210,
+      "complete_note_recall": 0.3229166666666667,
+      "complete_note_precision": 0.33423180592991913,
+      "complete_note_f1": 0.32847682119205296,
+      "note_error_rate": 0.6979166666666666,
+      "pitch_recall": 0.546875,
+      "microtonal_pitch_recall": 0.0,
+      "microtonal_complete_recall": 0.0,
+      "ordinary_pitch_recall": 0.65625,
+      "parse_failures": 0,
+      "false_fractional_on_ordinary": 0,
+      "extra_fractional_predictions": 0,
+      "predicted_fractional_events": 0,
+      "microtonal_pitch_precision": null,
+      "by_alteration": {
+        "-11/25": {
+          "reference": 32,
+          "pitch_correct": 0,
+          "complete_correct": 0
+        },
+        "1/2": {
+          "reference": 32,
+          "pitch_correct": 0,
+          "complete_correct": 0
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 7.335998213999119,
+  "preprocessing_manifest_sha256": "c840cd95676d94591e182f2fff1270c5639f0e52441e2b47f6660999412dfa00",
+  "limits": "Native graph via TensorFlow 2.18 + legacy Keras 2.18 compatibility, upstream targets 2.12. Reused exploratory tests. Fractional glyphs absent from native vocabulary."
+}

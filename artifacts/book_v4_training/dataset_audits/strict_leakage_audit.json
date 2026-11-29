@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "manifest_sha256": "3776ce95385af5a0f741589bf323166e26934960e144fc46acda58a210f0478c",
+  "split_plan_sha256": "5df735846190b8e4a3e42112dcb6912849499495aaa00778fae69ceb9bded500",
+  "counts": {
+    "train": {
+      "pairs": 3559,
+      "notes": 79609,
+      "microtones": 12568,
+      "source_spreads": 36,
+      "source_families": 34
+    },
+    "validation": {
+      "pairs": 1065,
+      "notes": 24303,
+      "microtones": 3750,
+      "source_spreads": 11,
+      "source_families": 9
+    },
+    "test": {
+      "pairs": 702,
+      "notes": 15748,
+      "microtones": 2520,
+      "source_spreads": 7,
+      "source_families": 7
+    }
+  },
+  "overlap_counts": {
+    "source_family": 0,
+    "source_spread": 0,
+    "raw_sha256": 0,
+    "parent_seed": 0,
+    "image_sha256": 0,
+    "reference_sha256": 0,
+    "event_sha256": 0
+  },
+  "cross_split_neighboring_spreads": 0,
+  "cross_split_16_pitch_or_interval_fingerprints": 0,
+  "quarantined_pairs": 3478,
+  "all_validated_candidates": 8804,
+  "policy": "Whole raw-spread families, 16-event pitch/interval duplicate grouping before splitting, historical anchors retained, conflicting-anchor families quarantined, adjacent full-spread guard bands. All derivatives inherit family split. No test accuracy or training outcomes used.",
+  "limits": "Conservative family and neighboring-spread isolation, not a proof of musicological composition identity; upstream pretraining overlap unknown.",
+  "historical_data_not_modified": true
+}

@@ -1,0 +1,1666 @@
+{
+  "purpose": "Persistent project record requested by the user. Read this file and linked reports before answering future experiment questions.",
+  "updated": "2026-11-20",
+  "user_preferences": [
+    "2026-11-29: publish documentation, code, aggregate results, and selected visual examples only. Keep datasets, archives, per-example exports, and weights local.",
+    "Keep datasets outside each model folder.",
+    "Record pretrained baseline before training and results after validation selection.",
+    "Report overall exact pitch+duration recall separately from exact fractional-pitch recall.",
+    "Keep source relatives in the same split; never train on evaluation labels or use test scores to choose checkpoints.",
+    "Continue reasonable local research/training autonomously.",
+    "Exclude SMT, the tested PrIMuS CRNN and HOMR lineage when choosing the next model."
+  ],
+  "datasets": {
+    "raw": "/home/charbelmanih/Documents/Dataset",
+    "active": "datasets/arabic_book_v4/paired_dataset",
+    "counts": {
+      "train": 3559,
+      "validation": 1065,
+      "test": 702
+    },
+    "train_notes": 79609,
+    "train_microtones": 12568,
+    "source_files": 92,
+    "page_regions": 183,
+    "music_regions": 173,
+    "staff_crops": 1869,
+    "all_authored_pairs": 8808,
+    "validated_pairs": 8804,
+    "exact_duplicates_removed": 4,
+    "quarantined_pairs": 3478,
+    "new_source_derived_validated_pairs": 8612,
+    "prior_example_revision_pairs": 192,
+    "prior_source_examples_revised": 188,
+    "all_old_data_unchanged": true,
+    "release": "datasets/arabic_book_v4/release_verification.json",
+    "registry": "datasets/dataset_registry.json",
+    "coverage": "datasets/arabic_book_v4/source_coverage.csv",
+    "strict_split_audit": "datasets/arabic_book_v4/strict_leakage_audit.json",
+    "near_overlap_audit": "datasets/arabic_book_v4/near_overlap_audit.json",
+    "source_family_plan": "datasets/arabic_book_v4/source_family_split.json",
+    "training_export": "datasets/arabic_book_v4/training_export",
+    "vocabulary_size_train_only": 62,
+    "vocabulary_unknown_validation_test": 0,
+    "fractional_signs_per_image": [
+      "-11/25",
+      "1/2"
+    ],
+    "visual_sample_pairs": 208,
+    "visual_sample_pages": 173,
+    "scope": "New authored synthetic rendering truth, not certified source-book transcriptions. Partial segmented source seeds disclosed. Composition identities and upstream pretraining overlap not certified.",
+    "models_trained_on_v4": [
+      "SMT",
+      "CRNN",
+      "Zeus",
+      "page-omr",
+      "NotA"
+    ]
+  },
+  "scoring": {
+    "shared": "common/evaluate_notes.py",
+    "overall": "Correct pitch AND exact duration / reference pitched events; not symbol accuracy.",
+    "microtonal": "Correct letter, octave and exact fractional alteration / reference fractional pitched events.",
+    "alterations": [
+      "-11/25",
+      "1/2"
+    ]
+  },
+  "SMT": {
+    "arabic_selected": "smt/runs/gpu_arabic_expansion_002/pilot/best",
+    "legacy_complete": [
+      191,
+      248
+    ],
+    "legacy_micro_pitch": [
+      8,
+      12
+    ],
+    "legacy_micro_complete": [
+      7,
+      12
+    ],
+    "overall_focused_complete": [
+      200,
+      248
+    ],
+    "overall_focused_micro": [
+      2,
+      12
+    ],
+    "history": "smt/RESULTS_HISTORY.md"
+  },
+  "CRNN": {
+    "selected_checkpoint": "crnn/runs/rare_class_sampling_008/pilot/best.pt",
+    "selected_checkpoint_sha256": "e8a7efabe0401ca162a8097f42f5659126756a01a56815802b1daad35582e7f3",
+    "baseline": "crnn/runs/native_baseline_001",
+    "before_training": {
+      "N": 248,
+      "M": 239,
+      "C": 152,
+      "S": 87,
+      "D": 9,
+      "I": 0,
+      "microtonal_reference": 12,
+      "microtonal_pitch_correct": 0,
+      "microtonal_complete_correct": 0,
+      "ordinary_reference": 236,
+      "ordinary_pitch_correct": 188,
+      "complete_note_recall": 0.6129032258064516,
+      "complete_note_precision": 0.6359832635983264,
+      "complete_note_f1": 0.6242299794661191,
+      "note_error_rate": 0.3870967741935484,
+      "pitch_recall": 0.7580645161290323,
+      "microtonal_pitch_recall": 0.0,
+      "microtonal_complete_recall": 0.0,
+      "ordinary_pitch_recall": 0.7966101694915254,
+      "parse_failures": 0,
+      "false_fractional_on_ordinary": 0,
+      "extra_fractional_predictions": 0,
+      "predicted_fractional_events": 0,
+      "microtonal_pitch_precision": null,
+      "by_alteration": {
+        "1/2": {
+          "reference": 4,
+          "pitch_correct": 0,
+          "complete_correct": 0
+        },
+        "-11/25": {
+          "reference": 8,
+          "pitch_correct": 0,
+          "complete_correct": 0
+        }
+      }
+    },
+    "after_training": {
+      "N": 248,
+      "M": 244,
+      "C": 193,
+      "S": 50,
+      "D": 5,
+      "I": 1,
+      "microtonal_reference": 12,
+      "microtonal_pitch_correct": 3,
+      "microtonal_complete_correct": 3,
+      "ordinary_reference": 236,
+      "ordinary_pitch_correct": 203,
+      "complete_note_recall": 0.7782258064516129,
+      "complete_note_precision": 0.7909836065573771,
+      "complete_note_f1": 0.7845528455284553,
+      "note_error_rate": 0.22580645161290322,
+      "pitch_recall": 0.8306451612903226,
+      "microtonal_pitch_recall": 0.25,
+      "microtonal_complete_recall": 0.25,
+      "ordinary_pitch_recall": 0.8601694915254238,
+      "parse_failures": 0,
+      "false_fractional_on_ordinary": 9,
+      "extra_fractional_predictions": 0,
+      "predicted_fractional_events": 12,
+      "microtonal_pitch_precision": 0.25,
+      "by_alteration": {
+        "1/2": {
+          "reference": 4,
+          "pitch_correct": 2,
+          "complete_correct": 2
+        },
+        "-11/25": {
+          "reference": 8,
+          "pitch_correct": 1,
+          "complete_correct": 1
+        }
+      }
+    },
+    "dataset": "datasets/arabic_expansion_v3/paired_dataset",
+    "split_counts": {
+      "train": 154,
+      "validation": 8,
+      "legacy_test": 10
+    },
+    "full_data_updates_attempted": 123000,
+    "trained_models_derived_from": "Published PrIMuS CNN-BiLSTM-CTC checkpoint only",
+    "documentation": "crnn/README.md",
+    "error_analysis": "crnn/runs/comparison/error_analysis.json",
+    "preview": "crnn/runs/rendered_comparison/before_after.png",
+    "publication": "local only",
+    "limitations": "Unresolved piece identities, unverified legacy references and reused exploratory test; raw-scan accuracy unmeasured.",
+    "previous_selected_checkpoint": "crnn/runs/new_scan_data_006/pilot/best.pt",
+    "previous_adaptation_results": {
+      "N": 248,
+      "M": 245,
+      "C": 188,
+      "S": 56,
+      "D": 4,
+      "I": 1,
+      "microtonal_reference": 12,
+      "microtonal_pitch_correct": 2,
+      "microtonal_complete_correct": 1,
+      "ordinary_reference": 236,
+      "ordinary_pitch_correct": 203,
+      "complete_note_recall": 0.7580645161290323,
+      "complete_note_precision": 0.7673469387755102,
+      "complete_note_f1": 0.7626774847870182,
+      "note_error_rate": 0.24596774193548387,
+      "pitch_recall": 0.8266129032258065,
+      "microtonal_pitch_recall": 0.16666666666666666,
+      "microtonal_complete_recall": 0.08333333333333333,
+      "ordinary_pitch_recall": 0.8601694915254238,
+      "parse_failures": 0,
+      "false_fractional_on_ordinary": 6,
+      "extra_fractional_predictions": 0,
+      "predicted_fractional_events": 9,
+      "microtonal_pitch_precision": 0.2222222222222222,
+      "by_alteration": {
+        "1/2": {
+          "reference": 4,
+          "pitch_correct": 1,
+          "complete_correct": 1
+        },
+        "-11/25": {
+          "reference": 8,
+          "pitch_correct": 1,
+          "complete_correct": 0
+        }
+      }
+    },
+    "latest_continuation": {
+      "run": "crnn/runs/rare_class_sampling_008",
+      "actual_new_training_pairs": 0,
+      "updates": 30000,
+      "selected_update": 22250,
+      "validation": {
+        "N": 187,
+        "M": 181,
+        "C": 142,
+        "S": 38,
+        "D": 7,
+        "I": 1,
+        "microtonal_reference": 8,
+        "microtonal_pitch_correct": 2,
+        "microtonal_complete_correct": 2,
+        "ordinary_reference": 179,
+        "ordinary_pitch_correct": 161,
+        "complete_note_recall": 0.7593582887700535,
+        "complete_note_precision": 0.7845303867403315,
+        "complete_note_f1": 0.7717391304347826,
+        "note_error_rate": 0.24598930481283424,
+        "pitch_recall": 0.8716577540106952,
+        "microtonal_pitch_recall": 0.25,
+        "microtonal_complete_recall": 0.25,
+        "ordinary_pitch_recall": 0.8994413407821229,
+        "parse_failures": 0,
+        "false_fractional_on_ordinary": 3,
+        "extra_fractional_predictions": 0,
+        "predicted_fractional_events": 5,
+        "microtonal_pitch_precision": 0.4,
+        "by_alteration": {
+          "1/2": {
+            "reference": 3,
+            "pitch_correct": 1,
+            "complete_correct": 1
+          },
+          "-11/25": {
+            "reference": 5,
+            "pitch_correct": 1,
+            "complete_correct": 1
+          }
+        }
+      },
+      "interpretation": "Rare-class sampling improved legacy Arabic 2/12 to 3/12, but synthetic Arabic regressed 4/64 to 3/64; unchanged 40000-update control retained its parent. Mixed exploratory results."
+    },
+    "new_source_test": {
+      "path": "datasets/arabic_scan_holdout_v1/paired_dataset",
+      "examples": 16,
+      "before": {
+        "N": 384,
+        "M": 350,
+        "C": 79,
+        "S": 270,
+        "D": 35,
+        "I": 1,
+        "microtonal_reference": 64,
+        "microtonal_pitch_correct": 2,
+        "microtonal_complete_correct": 1,
+        "ordinary_reference": 320,
+        "ordinary_pitch_correct": 112,
+        "complete_note_recall": 0.20572916666666666,
+        "complete_note_precision": 0.2257142857142857,
+        "complete_note_f1": 0.21525885558583105,
+        "note_error_rate": 0.796875,
+        "pitch_recall": 0.296875,
+        "microtonal_pitch_recall": 0.03125,
+        "microtonal_complete_recall": 0.015625,
+        "ordinary_pitch_recall": 0.35,
+        "parse_failures": 0,
+        "false_fractional_on_ordinary": 17,
+        "extra_fractional_predictions": 0,
+        "predicted_fractional_events": 24,
+        "microtonal_pitch_precision": 0.08333333333333333,
+        "by_alteration": {
+          "-11/25": {
+            "reference": 32,
+            "pitch_correct": 1,
+            "complete_correct": 0
+          },
+          "1/2": {
+            "reference": 32,
+            "pitch_correct": 1,
+            "complete_correct": 1
+          }
+        }
+      },
+      "after": {
+        "N": 384,
+        "M": 363,
+        "C": 135,
+        "S": 224,
+        "D": 25,
+        "I": 4,
+        "microtonal_reference": 64,
+        "microtonal_pitch_correct": 3,
+        "microtonal_complete_correct": 1,
+        "ordinary_reference": 320,
+        "ordinary_pitch_correct": 160,
+        "complete_note_recall": 0.3515625,
+        "complete_note_precision": 0.371900826446281,
+        "complete_note_f1": 0.3614457831325301,
+        "note_error_rate": 0.6588541666666666,
+        "pitch_recall": 0.4244791666666667,
+        "microtonal_pitch_recall": 0.046875,
+        "microtonal_complete_recall": 0.015625,
+        "ordinary_pitch_recall": 0.5,
+        "parse_failures": 0,
+        "false_fractional_on_ordinary": 12,
+        "extra_fractional_predictions": 1,
+        "predicted_fractional_events": 31,
+        "microtonal_pitch_precision": 0.0967741935483871,
+        "by_alteration": {
+          "-11/25": {
+            "reference": 32,
+            "pitch_correct": 2,
+            "complete_correct": 1
+          },
+          "1/2": {
+            "reference": 32,
+            "pitch_correct": 1,
+            "complete_correct": 0
+          }
+        }
+      },
+      "selection_policy": "never used for vocabulary, updates, checkpoint choice or parameter changes",
+      "after_run006": {
+        "N": 384,
+        "M": 356,
+        "C": 127,
+        "S": 226,
+        "D": 31,
+        "I": 3,
+        "microtonal_reference": 64,
+        "microtonal_pitch_correct": 4,
+        "microtonal_complete_correct": 2,
+        "ordinary_reference": 320,
+        "ordinary_pitch_correct": 152,
+        "complete_note_recall": 0.3307291666666667,
+        "complete_note_precision": 0.35674157303370785,
+        "complete_note_f1": 0.34324324324324323,
+        "note_error_rate": 0.6770833333333334,
+        "pitch_recall": 0.40625,
+        "microtonal_pitch_recall": 0.0625,
+        "microtonal_complete_recall": 0.03125,
+        "ordinary_pitch_recall": 0.475,
+        "parse_failures": 0,
+        "false_fractional_on_ordinary": 10,
+        "extra_fractional_predictions": 2,
+        "predicted_fractional_events": 24,
+        "microtonal_pitch_precision": 0.16666666666666666,
+        "by_alteration": {
+          "-11/25": {
+            "reference": 32,
+            "pitch_correct": 2,
+            "complete_correct": 1
+          },
+          "1/2": {
+            "reference": 32,
+            "pitch_correct": 2,
+            "complete_correct": 1
+          }
+        }
+      }
+    },
+    "extended_training": {
+      "selection_policy": "Validation Arabic pitch recall, complete-note F1, then lower NER; test results not used for selection. Each candidate meets the declared validation F1 floor.",
+      "selected_run": "rare_class_sampling_008",
+      "selected_checkpoint": "crnn/runs/rare_class_sampling_008/pilot/best.pt",
+      "round_full_data_updates": 70000,
+      "new_labelled_examples": 0,
+      "arms": {
+        "new_scan_data_006": {
+          "training": {
+            "updates": 20000,
+            "elapsed_seconds": 140.6372390329998,
+            "last_loss": 0.05275547131896019
+          },
+          "validation": {
+            "N": 187,
+            "M": 183,
+            "C": 145,
+            "S": 36,
+            "D": 6,
+            "I": 2,
+            "microtonal_reference": 8,
+            "microtonal_pitch_correct": 1,
+            "microtonal_complete_correct": 1,
+            "ordinary_reference": 179,
+            "ordinary_pitch_correct": 162,
+            "complete_note_recall": 0.7754010695187166,
+            "complete_note_precision": 0.7923497267759563,
+            "complete_note_f1": 0.7837837837837838,
+            "note_error_rate": 0.23529411764705882,
+            "pitch_recall": 0.8716577540106952,
+            "microtonal_pitch_recall": 0.125,
+            "microtonal_complete_recall": 0.125,
+            "ordinary_pitch_recall": 0.9050279329608939,
+            "parse_failures": 0,
+            "false_fractional_on_ordinary": 2,
+            "extra_fractional_predictions": 0,
+            "predicted_fractional_events": 4,
+            "microtonal_pitch_precision": 0.25,
+            "by_alteration": {
+              "1/2": {
+                "reference": 3,
+                "pitch_correct": 1,
+                "complete_correct": 1
+              },
+              "-11/25": {
+                "reference": 5,
+                "pitch_correct": 0,
+                "complete_correct": 0
+              }
+            }
+          },
+          "test": {
+            "N": 248,
+            "M": 245,
+            "C": 191,
+            "S": 52,
+            "D": 5,
+            "I": 2,
+            "microtonal_reference": 12,
+            "microtonal_pitch_correct": 2,
+            "microtonal_complete_correct": 2,
+            "ordinary_reference": 236,
+            "ordinary_pitch_correct": 205,
+            "complete_note_recall": 0.7701612903225806,
+            "complete_note_precision": 0.7795918367346939,
+            "complete_note_f1": 0.7748478701825557,
+            "note_error_rate": 0.23790322580645162,
+            "pitch_recall": 0.8346774193548387,
+            "microtonal_pitch_recall": 0.16666666666666666,
+            "microtonal_complete_recall": 0.16666666666666666,
+            "ordinary_pitch_recall": 0.8686440677966102,
+            "parse_failures": 0,
+            "false_fractional_on_ordinary": 7,
+            "extra_fractional_predictions": 0,
+            "predicted_fractional_events": 10,
+            "microtonal_pitch_precision": 0.2,
+            "by_alteration": {
+              "1/2": {
+                "reference": 4,
+                "pitch_correct": 2,
+                "complete_correct": 2
+              },
+              "-11/25": {
+                "reference": 8,
+                "pitch_correct": 0,
+                "complete_correct": 0
+              }
+            }
+          },
+          "fresh_test_after": {
+            "N": 384,
+            "M": 356,
+            "C": 127,
+            "S": 226,
+            "D": 31,
+            "I": 3,
+            "microtonal_reference": 64,
+            "microtonal_pitch_correct": 4,
+            "microtonal_complete_correct": 2,
+            "ordinary_reference": 320,
+            "ordinary_pitch_correct": 152,
+            "complete_note_recall": 0.3307291666666667,
+            "complete_note_precision": 0.35674157303370785,
+            "complete_note_f1": 0.34324324324324323,
+            "note_error_rate": 0.6770833333333334,
+            "pitch_recall": 0.40625,
+            "microtonal_pitch_recall": 0.0625,
+            "microtonal_complete_recall": 0.03125,
+            "ordinary_pitch_recall": 0.475,
+            "parse_failures": 0,
+            "false_fractional_on_ordinary": 10,
+            "extra_fractional_predictions": 2,
+            "predicted_fractional_events": 24,
+            "microtonal_pitch_precision": 0.16666666666666666,
+            "by_alteration": {
+              "-11/25": {
+                "reference": 32,
+                "pitch_correct": 2,
+                "complete_correct": 1
+              },
+              "1/2": {
+                "reference": 32,
+                "pitch_correct": 2,
+                "complete_correct": 1
+              }
+            }
+          },
+          "checkpoint_sha256": "121d8e2601fa1286176b39ec1567883a9b1392f8d0db59ebdb299d02fcdc79f5",
+          "selected_step": 16000
+        },
+        "long_continuation_007": {
+          "training": {
+            "updates": 40000,
+            "elapsed_seconds": 280.04525722400285,
+            "last_loss": 0.07685263454914093
+          },
+          "validation": {
+            "N": 187,
+            "M": 183,
+            "C": 145,
+            "S": 36,
+            "D": 6,
+            "I": 2,
+            "microtonal_reference": 8,
+            "microtonal_pitch_correct": 1,
+            "microtonal_complete_correct": 1,
+            "ordinary_reference": 179,
+            "ordinary_pitch_correct": 162,
+            "complete_note_recall": 0.7754010695187166,
+            "complete_note_precision": 0.7923497267759563,
+            "complete_note_f1": 0.7837837837837838,
+            "note_error_rate": 0.23529411764705882,
+            "pitch_recall": 0.8716577540106952,
+            "microtonal_pitch_recall": 0.125,
+            "microtonal_complete_recall": 0.125,
+            "ordinary_pitch_recall": 0.9050279329608939,
+            "parse_failures": 0,
+            "false_fractional_on_ordinary": 2,
+            "extra_fractional_predictions": 0,
+            "predicted_fractional_events": 4,
+            "microtonal_pitch_precision": 0.25,
+            "by_alteration": {
+              "1/2": {
+                "reference": 3,
+                "pitch_correct": 1,
+                "complete_correct": 1
+              },
+              "-11/25": {
+                "reference": 5,
+                "pitch_correct": 0,
+                "complete_correct": 0
+              }
+            }
+          },
+          "test": {
+            "N": 248,
+            "M": 245,
+            "C": 191,
+            "S": 52,
+            "D": 5,
+            "I": 2,
+            "microtonal_reference": 12,
+            "microtonal_pitch_correct": 2,
+            "microtonal_complete_correct": 2,
+            "ordinary_reference": 236,
+            "ordinary_pitch_correct": 205,
+            "complete_note_recall": 0.7701612903225806,
+            "complete_note_precision": 0.7795918367346939,
+            "complete_note_f1": 0.7748478701825557,
+            "note_error_rate": 0.23790322580645162,
+            "pitch_recall": 0.8346774193548387,
+            "microtonal_pitch_recall": 0.16666666666666666,
+            "microtonal_complete_recall": 0.16666666666666666,
+            "ordinary_pitch_recall": 0.8686440677966102,
+            "parse_failures": 0,
+            "false_fractional_on_ordinary": 7,
+            "extra_fractional_predictions": 0,
+            "predicted_fractional_events": 10,
+            "microtonal_pitch_precision": 0.2,
+            "by_alteration": {
+              "1/2": {
+                "reference": 4,
+                "pitch_correct": 2,
+                "complete_correct": 2
+              },
+              "-11/25": {
+                "reference": 8,
+                "pitch_correct": 0,
+                "complete_correct": 0
+              }
+            }
+          },
+          "fresh_test_after": {
+            "N": 384,
+            "M": 356,
+            "C": 127,
+            "S": 226,
+            "D": 31,
+            "I": 3,
+            "microtonal_reference": 64,
+            "microtonal_pitch_correct": 4,
+            "microtonal_complete_correct": 2,
+            "ordinary_reference": 320,
+            "ordinary_pitch_correct": 152,
+            "complete_note_recall": 0.3307291666666667,
+            "complete_note_precision": 0.35674157303370785,
+            "complete_note_f1": 0.34324324324324323,
+            "note_error_rate": 0.6770833333333334,
+            "pitch_recall": 0.40625,
+            "microtonal_pitch_recall": 0.0625,
+            "microtonal_complete_recall": 0.03125,
+            "ordinary_pitch_recall": 0.475,
+            "parse_failures": 0,
+            "false_fractional_on_ordinary": 10,
+            "extra_fractional_predictions": 2,
+            "predicted_fractional_events": 24,
+            "microtonal_pitch_precision": 0.16666666666666666,
+            "by_alteration": {
+              "-11/25": {
+                "reference": 32,
+                "pitch_correct": 2,
+                "complete_correct": 1
+              },
+              "1/2": {
+                "reference": 32,
+                "pitch_correct": 2,
+                "complete_correct": 1
+              }
+            }
+          },
+          "checkpoint_sha256": "121d8e2601fa1286176b39ec1567883a9b1392f8d0db59ebdb299d02fcdc79f5",
+          "selected_step": 0
+        },
+        "rare_class_sampling_008": {
+          "training": {
+            "updates": 30000,
+            "elapsed_seconds": 214.8922458220004,
+            "last_loss": 0.22092656791210175
+          },
+          "validation": {
+            "N": 187,
+            "M": 181,
+            "C": 142,
+            "S": 38,
+            "D": 7,
+            "I": 1,
+            "microtonal_reference": 8,
+            "microtonal_pitch_correct": 2,
+            "microtonal_complete_correct": 2,
+            "ordinary_reference": 179,
+            "ordinary_pitch_correct": 161,
+            "complete_note_recall": 0.7593582887700535,
+            "complete_note_precision": 0.7845303867403315,
+            "complete_note_f1": 0.7717391304347826,
+            "note_error_rate": 0.24598930481283424,
+            "pitch_recall": 0.8716577540106952,
+            "microtonal_pitch_recall": 0.25,
+            "microtonal_complete_recall": 0.25,
+            "ordinary_pitch_recall": 0.8994413407821229,
+            "parse_failures": 0,
+            "false_fractional_on_ordinary": 3,
+            "extra_fractional_predictions": 0,
+            "predicted_fractional_events": 5,
+            "microtonal_pitch_precision": 0.4,
+            "by_alteration": {
+              "1/2": {
+                "reference": 3,
+                "pitch_correct": 1,
+                "complete_correct": 1
+              },
+              "-11/25": {
+                "reference": 5,
+                "pitch_correct": 1,
+                "complete_correct": 1
+              }
+            }
+          },
+          "test": {
+            "N": 248,
+            "M": 244,
+            "C": 193,
+            "S": 50,
+            "D": 5,
+            "I": 1,
+            "microtonal_reference": 12,
+            "microtonal_pitch_correct": 3,
+            "microtonal_complete_correct": 3,
+            "ordinary_reference": 236,
+            "ordinary_pitch_correct": 203,
+            "complete_note_recall": 0.7782258064516129,
+            "complete_note_precision": 0.7909836065573771,
+            "complete_note_f1": 0.7845528455284553,
+            "note_error_rate": 0.22580645161290322,
+            "pitch_recall": 0.8306451612903226,
+            "microtonal_pitch_recall": 0.25,
+            "microtonal_complete_recall": 0.25,
+            "ordinary_pitch_recall": 0.8601694915254238,
+            "parse_failures": 0,
+            "false_fractional_on_ordinary": 9,
+            "extra_fractional_predictions": 0,
+            "predicted_fractional_events": 12,
+            "microtonal_pitch_precision": 0.25,
+            "by_alteration": {
+              "1/2": {
+                "reference": 4,
+                "pitch_correct": 2,
+                "complete_correct": 2
+              },
+              "-11/25": {
+                "reference": 8,
+                "pitch_correct": 1,
+                "complete_correct": 1
+              }
+            }
+          },
+          "fresh_test_after": {
+            "N": 384,
+            "M": 363,
+            "C": 135,
+            "S": 224,
+            "D": 25,
+            "I": 4,
+            "microtonal_reference": 64,
+            "microtonal_pitch_correct": 3,
+            "microtonal_complete_correct": 1,
+            "ordinary_reference": 320,
+            "ordinary_pitch_correct": 160,
+            "complete_note_recall": 0.3515625,
+            "complete_note_precision": 0.371900826446281,
+            "complete_note_f1": 0.3614457831325301,
+            "note_error_rate": 0.6588541666666666,
+            "pitch_recall": 0.4244791666666667,
+            "microtonal_pitch_recall": 0.046875,
+            "microtonal_complete_recall": 0.015625,
+            "ordinary_pitch_recall": 0.5,
+            "parse_failures": 0,
+            "false_fractional_on_ordinary": 12,
+            "extra_fractional_predictions": 1,
+            "predicted_fractional_events": 31,
+            "microtonal_pitch_precision": 0.0967741935483871,
+            "by_alteration": {
+              "-11/25": {
+                "reference": 32,
+                "pitch_correct": 2,
+                "complete_correct": 1
+              },
+              "1/2": {
+                "reference": 32,
+                "pitch_correct": 1,
+                "complete_correct": 0
+              }
+            }
+          },
+          "checkpoint_sha256": "e8a7efabe0401ca162a8097f42f5659126756a01a56815802b1daad35582e7f3",
+          "selected_step": 22250
+        }
+      },
+      "test_status": "Both tests are reused exploratory evaluations, not untouched benchmarks."
+    },
+    "extended_training_documentation": "crnn/EXTENDED_TRAINING_007_008.md",
+    "new_scan_training_round": {
+      "run": "crnn/runs/new_scan_data_006",
+      "actual_new_training_pairs": 64,
+      "new_source_test_pairs": 16,
+      "updates": 20000,
+      "selected_update": 16000,
+      "validation": {
+        "N": 187,
+        "M": 183,
+        "C": 145,
+        "S": 36,
+        "D": 6,
+        "I": 2,
+        "microtonal_reference": 8,
+        "microtonal_pitch_correct": 1,
+        "microtonal_complete_correct": 1,
+        "ordinary_reference": 179,
+        "ordinary_pitch_correct": 162,
+        "complete_note_recall": 0.7754010695187166,
+        "complete_note_precision": 0.7923497267759563,
+        "complete_note_f1": 0.7837837837837838,
+        "note_error_rate": 0.23529411764705882,
+        "pitch_recall": 0.8716577540106952,
+        "microtonal_pitch_recall": 0.125,
+        "microtonal_complete_recall": 0.125,
+        "ordinary_pitch_recall": 0.9050279329608939,
+        "parse_failures": 0,
+        "false_fractional_on_ordinary": 2,
+        "extra_fractional_predictions": 0,
+        "predicted_fractional_events": 4,
+        "microtonal_pitch_precision": 0.25,
+        "by_alteration": {
+          "1/2": {
+            "reference": 3,
+            "pitch_correct": 1,
+            "complete_correct": 1
+          },
+          "-11/25": {
+            "reference": 5,
+            "pitch_correct": 0,
+            "complete_correct": 0
+          }
+        }
+      },
+      "interpretation": "Legacy Arabic pitch count unchanged at 2/12; new-source synthetic Arabic recall improved from 2/64 to 4/64 but remains weak. Source isolation does not establish piece isolation."
+    }
+  },
+  "findings": [
+    "Native CRNN vocabulary had no fractional pitches; adaptation made them representable.",
+    "Latest synthetic training Arabic recognition is 629/683 (92.1%), versus 2/8 validation and 3/12 legacy test: strong training/evaluation gap.",
+    "Before latest training, six of seven validation microtonal pitch errors retained letter and octave; five also retained duration.",
+    "718 fractional training events occupy 113 joint classes; 55 have <=5 examples. All eight validation fractional tokens are represented in training. Both SMT and CRNN use joint fractional-note tokens.",
+    "SMT weights microtonal tokens by four; CRNN standard CTC and sample replay have a different objective. Architecture alone was not isolated.",
+    "Legacy training and validation have identical resized staff spacing/top (10.67/42.92); synthetic training varies.",
+    "40000 additional unchanged updates retained run006 parent. A separate 30000-update rare-class sampler selected update22250 by validation: legacy micro2/12->3/12, complete191/248->193/248; synthetic micro4/64->3/64, complete127/384->135/384.",
+    "All 188 pairs/cache hashes checked; parents and vocabulary unchanged; actual last CNN/head weights changed; 13 relevant tests passed.",
+    "Later Zeus LMX audit found21 cases where visual fractional carry disagrees with stored semantic pitches:16train1validation4test. Prior XML/render roundtrips did not establish visually unambiguous music. References preserved. Visual-only Zeus arm quarantines16training cases; fixed heldout sets unchanged.",
+    "Zeus native baseline184/248 complete and0/12fractional; independently verified34/34native TF/PyTorch sequences.",
+    "22000Zeus full-data updates attempted across3arms; semantic-suffix arms rejected by validation. Visual-format arm selected5500updates from native weights,138training examples after16training-onlyquarantines.",
+    "Selected Zeus: legacy194/248complete,11/12fractional pitch,8/12fractional pitch+duration; source-synthetic229/384complete,54/64fractional pitch,45/64fractional complete.",
+    "Zeus overpredicts fractionals:13ordinary legacy notes and54ordinary synthetic notes; fractional pitch precision11/24and54/115. Nine legacy false fractionals have explicit wrongly predicted glyphs, four carry from earlier signs. None of13matches the recorded source visual ambiguities.",
+    "Zeus failure on one legacy fractional pitch is C5+1/2duration1/12 decoded as D5natural1/8; three other correctly pitched fractionals have wrong duration.",
+    "Visual-format+training-quarantine arm outperformed semantic-suffix arms; changes are bundled, so this does not isolate format, quarantine or architecture as the cause."
+  ],
+  "limits": [
+    "Both test sets have already been evaluated: reused exploratory tests, not untouched benchmarks.",
+    "Source-spread isolation passed checkable guards; composition/piece independence is unresolved.",
+    "Authored synthetic exercises have exact rendered labels; they are not certified transcriptions of raw book scans.",
+    "Legacy references are unverified synthetic references; raw-book recognition accuracy is unmeasured.",
+    "Eight validation and twelve legacy test microtones are small samples. Repeated experiment selection can overfit validation."
+  ],
+  "reports": [
+    "crnn/EXTENDED_TRAINING_007_008.md",
+    "crnn/runs/generalization_diagnosis_007.json",
+    "crnn/runs/extended_training_comparison.json",
+    "crnn/runs/extended_training_before_after.csv",
+    "smt/README.md",
+    "zeus/README.md"
+  ],
+  "Zeus": {
+    "model": "Zeus solo26 ayce-2026-08-03",
+    "method": "Residual CNN + BiLSTM encoder + Bahdanau attention LSTM decoder, visual LMX",
+    "selected_run": "visual_targets_004",
+    "selected_checkpoint": "zeus/runs/visual_targets_004/pilot/best.pt",
+    "selected_checkpoint_sha256": "4af1c73a0c7290e166c1759c41703246364cb9ed75215ddc83a988637590af32",
+    "full_data_updates_attempted": 22000,
+    "selected_lineage_full_data_updates": 5500,
+    "discarded_gate_updates": 1500,
+    "discarded_timing_updates": 10,
+    "new_labelled_images": 0,
+    "training_examples": 138,
+    "training_pitched_events": 2885,
+    "training_fractional_events": 655,
+    "quarantined_training_pairs": 16,
+    "validation_examples": 8,
+    "legacy_test_examples": 10,
+    "source_synthetic_test_examples": 16,
+    "native_baseline": {
+      "main_validation": {
+        "N": 187,
+        "M": 180,
+        "C": 132,
+        "S": 46,
+        "D": 9,
+        "I": 2,
+        "microtonal_reference": 8,
+        "microtonal_pitch_correct": 0,
+        "microtonal_complete_correct": 0,
+        "ordinary_reference": 179,
+        "ordinary_pitch_correct": 156,
+        "complete_note_recall": 0.7058823529411765,
+        "complete_note_precision": 0.7333333333333333,
+        "complete_note_f1": 0.7193460490463215,
+        "note_error_rate": 0.3048128342245989,
+        "pitch_recall": 0.8342245989304813,
+        "microtonal_pitch_recall": 0.0,
+        "microtonal_complete_recall": 0.0,
+        "ordinary_pitch_recall": 0.8715083798882681,
+        "parse_failures": 0,
+        "false_fractional_on_ordinary": 0,
+        "extra_fractional_predictions": 0,
+        "predicted_fractional_events": 0,
+        "microtonal_pitch_precision": null,
+        "by_alteration": {
+          "1/2": {
+            "reference": 3,
+            "pitch_correct": 0,
+            "complete_correct": 0
+          },
+          "-11/25": {
+            "reference": 5,
+            "pitch_correct": 0,
+            "complete_correct": 0
+          }
+        }
+      },
+      "main_test": {
+        "N": 248,
+        "M": 245,
+        "C": 184,
+        "S": 55,
+        "D": 9,
+        "I": 6,
+        "microtonal_reference": 12,
+        "microtonal_pitch_correct": 0,
+        "microtonal_complete_correct": 0,
+        "ordinary_reference": 236,
+        "ordinary_pitch_correct": 211,
+        "complete_note_recall": 0.7419354838709677,
+        "complete_note_precision": 0.7510204081632653,
+        "complete_note_f1": 0.7464503042596349,
+        "note_error_rate": 0.28225806451612906,
+        "pitch_recall": 0.8508064516129032,
+        "microtonal_pitch_recall": 0.0,
+        "microtonal_complete_recall": 0.0,
+        "ordinary_pitch_recall": 0.8940677966101694,
+        "parse_failures": 0,
+        "false_fractional_on_ordinary": 0,
+        "extra_fractional_predictions": 0,
+        "predicted_fractional_events": 0,
+        "microtonal_pitch_precision": null,
+        "by_alteration": {
+          "1/2": {
+            "reference": 4,
+            "pitch_correct": 0,
+            "complete_correct": 0
+          },
+          "-11/25": {
+            "reference": 8,
+            "pitch_correct": 0,
+            "complete_correct": 0
+          }
+        }
+      },
+      "source_synthetic_test": {
+        "N": 384,
+        "M": 371,
+        "C": 124,
+        "S": 239,
+        "D": 21,
+        "I": 8,
+        "microtonal_reference": 64,
+        "microtonal_pitch_correct": 0,
+        "microtonal_complete_correct": 0,
+        "ordinary_reference": 320,
+        "ordinary_pitch_correct": 210,
+        "complete_note_recall": 0.3229166666666667,
+        "complete_note_precision": 0.33423180592991913,
+        "complete_note_f1": 0.32847682119205296,
+        "note_error_rate": 0.6979166666666666,
+        "pitch_recall": 0.546875,
+        "microtonal_pitch_recall": 0.0,
+        "microtonal_complete_recall": 0.0,
+        "ordinary_pitch_recall": 0.65625,
+        "parse_failures": 0,
+        "false_fractional_on_ordinary": 0,
+        "extra_fractional_predictions": 0,
+        "predicted_fractional_events": 0,
+        "microtonal_pitch_precision": null,
+        "by_alteration": {
+          "-11/25": {
+            "reference": 32,
+            "pitch_correct": 0,
+            "complete_correct": 0
+          },
+          "1/2": {
+            "reference": 32,
+            "pitch_correct": 0,
+            "complete_correct": 0
+          }
+        }
+      }
+    },
+    "after_training": {
+      "legacy_test": {
+        "N": 248,
+        "M": 246,
+        "C": 194,
+        "S": 51,
+        "D": 3,
+        "I": 1,
+        "microtonal_reference": 12,
+        "microtonal_pitch_correct": 11,
+        "microtonal_complete_correct": 8,
+        "ordinary_reference": 236,
+        "ordinary_pitch_correct": 208,
+        "complete_note_recall": 0.782258064516129,
+        "complete_note_precision": 0.7886178861788617,
+        "complete_note_f1": 0.7854251012145749,
+        "note_error_rate": 0.2217741935483871,
+        "pitch_recall": 0.8830645161290323,
+        "microtonal_pitch_recall": 0.9166666666666666,
+        "microtonal_complete_recall": 0.6666666666666666,
+        "ordinary_pitch_recall": 0.8813559322033898,
+        "parse_failures": 0,
+        "false_fractional_on_ordinary": 13,
+        "extra_fractional_predictions": 0,
+        "predicted_fractional_events": 24,
+        "microtonal_pitch_precision": 0.4583333333333333,
+        "by_alteration": {
+          "1/2": {
+            "reference": 4,
+            "pitch_correct": 3,
+            "complete_correct": 3
+          },
+          "-11/25": {
+            "reference": 8,
+            "pitch_correct": 8,
+            "complete_correct": 5
+          }
+        }
+      },
+      "source_synthetic_test": {
+        "N": 384,
+        "M": 383,
+        "C": 229,
+        "S": 149,
+        "D": 6,
+        "I": 5,
+        "microtonal_reference": 64,
+        "microtonal_pitch_correct": 54,
+        "microtonal_complete_correct": 45,
+        "ordinary_reference": 320,
+        "ordinary_pitch_correct": 202,
+        "complete_note_recall": 0.5963541666666666,
+        "complete_note_precision": 0.597911227154047,
+        "complete_note_f1": 0.5971316818774446,
+        "note_error_rate": 0.4166666666666667,
+        "pitch_recall": 0.6666666666666666,
+        "microtonal_pitch_recall": 0.84375,
+        "microtonal_complete_recall": 0.703125,
+        "ordinary_pitch_recall": 0.63125,
+        "parse_failures": 0,
+        "false_fractional_on_ordinary": 54,
+        "extra_fractional_predictions": 2,
+        "predicted_fractional_events": 115,
+        "microtonal_pitch_precision": 0.46956521739130436,
+        "by_alteration": {
+          "-11/25": {
+            "reference": 32,
+            "pitch_correct": 27,
+            "complete_correct": 22
+          },
+          "1/2": {
+            "reference": 32,
+            "pitch_correct": 27,
+            "complete_correct": 23
+          }
+        }
+      },
+      "validation": {
+        "N": 187,
+        "M": 182,
+        "C": 149,
+        "S": 32,
+        "D": 6,
+        "I": 1,
+        "microtonal_reference": 8,
+        "microtonal_pitch_correct": 8,
+        "microtonal_complete_correct": 8,
+        "ordinary_reference": 179,
+        "ordinary_pitch_correct": 162,
+        "complete_note_recall": 0.7967914438502673,
+        "complete_note_precision": 0.8186813186813187,
+        "complete_note_f1": 0.8075880758807588,
+        "note_error_rate": 0.20855614973262032,
+        "pitch_recall": 0.9090909090909091,
+        "microtonal_pitch_recall": 1.0,
+        "microtonal_complete_recall": 1.0,
+        "ordinary_pitch_recall": 0.9050279329608939,
+        "parse_failures": 0,
+        "false_fractional_on_ordinary": 7,
+        "extra_fractional_predictions": 1,
+        "predicted_fractional_events": 16,
+        "microtonal_pitch_precision": 0.5,
+        "by_alteration": {
+          "1/2": {
+            "reference": 3,
+            "pitch_correct": 3,
+            "complete_correct": 3
+          },
+          "-11/25": {
+            "reference": 5,
+            "pitch_correct": 5,
+            "complete_correct": 5
+          }
+        }
+      },
+      "synthetic_training": {
+        "N": 2224,
+        "M": 2226,
+        "C": 1786,
+        "S": 433,
+        "D": 5,
+        "I": 7,
+        "microtonal_reference": 623,
+        "microtonal_pitch_correct": 605,
+        "microtonal_complete_correct": 597,
+        "ordinary_reference": 1601,
+        "ordinary_pitch_correct": 1212,
+        "complete_note_recall": 0.8030575539568345,
+        "complete_note_precision": 0.8023360287511231,
+        "complete_note_f1": 0.8026966292134832,
+        "note_error_rate": 0.20008992805755396,
+        "pitch_recall": 0.8169964028776978,
+        "microtonal_pitch_recall": 0.971107544141252,
+        "microtonal_complete_recall": 0.9582664526484751,
+        "ordinary_pitch_recall": 0.7570268582136165,
+        "parse_failures": 0,
+        "false_fractional_on_ordinary": 357,
+        "extra_fractional_predictions": 3,
+        "predicted_fractional_events": 976,
+        "microtonal_pitch_precision": 0.6198770491803278,
+        "by_alteration": {
+          "-11/25": {
+            "reference": 322,
+            "pitch_correct": 315,
+            "complete_correct": 311
+          },
+          "1/2": {
+            "reference": 301,
+            "pitch_correct": 290,
+            "complete_correct": 286
+          }
+        }
+      }
+    },
+    "phases": {
+      "arabic_adaptation_002": {
+        "updates": 8000,
+        "selected_update": 0,
+        "validation": {
+          "N": 187,
+          "M": 180,
+          "C": 132,
+          "S": 46,
+          "D": 9,
+          "I": 2,
+          "microtonal_reference": 8,
+          "microtonal_pitch_correct": 0,
+          "microtonal_complete_correct": 0,
+          "ordinary_reference": 179,
+          "ordinary_pitch_correct": 156,
+          "complete_note_recall": 0.7058823529411765,
+          "complete_note_precision": 0.7333333333333333,
+          "complete_note_f1": 0.7193460490463215,
+          "note_error_rate": 0.3048128342245989,
+          "pitch_recall": 0.8342245989304813,
+          "microtonal_pitch_recall": 0.0,
+          "microtonal_complete_recall": 0.0,
+          "ordinary_pitch_recall": 0.8715083798882681,
+          "parse_failures": 0,
+          "false_fractional_on_ordinary": 0,
+          "extra_fractional_predictions": 0,
+          "predicted_fractional_events": 0,
+          "microtonal_pitch_precision": null,
+          "by_alteration": {
+            "1/2": {
+              "reference": 3,
+              "pitch_correct": 0,
+              "complete_correct": 0
+            },
+            "-11/25": {
+              "reference": 5,
+              "pitch_correct": 0,
+              "complete_correct": 0
+            }
+          }
+        },
+        "legacy_test": {
+          "N": 248,
+          "M": 245,
+          "C": 184,
+          "S": 55,
+          "D": 9,
+          "I": 6,
+          "microtonal_reference": 12,
+          "microtonal_pitch_correct": 0,
+          "microtonal_complete_correct": 0,
+          "ordinary_reference": 236,
+          "ordinary_pitch_correct": 211,
+          "complete_note_recall": 0.7419354838709677,
+          "complete_note_precision": 0.7510204081632653,
+          "complete_note_f1": 0.7464503042596349,
+          "note_error_rate": 0.28225806451612906,
+          "pitch_recall": 0.8508064516129032,
+          "microtonal_pitch_recall": 0.0,
+          "microtonal_complete_recall": 0.0,
+          "ordinary_pitch_recall": 0.8940677966101694,
+          "parse_failures": 0,
+          "false_fractional_on_ordinary": 0,
+          "extra_fractional_predictions": 0,
+          "predicted_fractional_events": 0,
+          "microtonal_pitch_precision": null,
+          "by_alteration": {
+            "1/2": {
+              "reference": 4,
+              "pitch_correct": 0,
+              "complete_correct": 0
+            },
+            "-11/25": {
+              "reference": 8,
+              "pitch_correct": 0,
+              "complete_correct": 0
+            }
+          }
+        },
+        "source_synthetic_test": {
+          "N": 384,
+          "M": 371,
+          "C": 124,
+          "S": 239,
+          "D": 21,
+          "I": 8,
+          "microtonal_reference": 64,
+          "microtonal_pitch_correct": 0,
+          "microtonal_complete_correct": 0,
+          "ordinary_reference": 320,
+          "ordinary_pitch_correct": 210,
+          "complete_note_recall": 0.3229166666666667,
+          "complete_note_precision": 0.33423180592991913,
+          "complete_note_f1": 0.32847682119205296,
+          "note_error_rate": 0.6979166666666666,
+          "pitch_recall": 0.546875,
+          "microtonal_pitch_recall": 0.0,
+          "microtonal_complete_recall": 0.0,
+          "ordinary_pitch_recall": 0.65625,
+          "parse_failures": 0,
+          "false_fractional_on_ordinary": 0,
+          "extra_fractional_predictions": 0,
+          "predicted_fractional_events": 0,
+          "microtonal_pitch_precision": null,
+          "by_alteration": {
+            "-11/25": {
+              "reference": 32,
+              "pitch_correct": 0,
+              "complete_correct": 0
+            },
+            "1/2": {
+              "reference": 32,
+              "pitch_correct": 0,
+              "complete_correct": 0
+            }
+          }
+        },
+        "metadata_sha256": "99f57924f7f804941ec9fef53ae9e270cb07c642156a95ce46583047c0ab3589"
+      },
+      "visual_adaptation_003": {
+        "updates": 8000,
+        "selected_update": 0,
+        "validation": {
+          "N": 187,
+          "M": 180,
+          "C": 132,
+          "S": 46,
+          "D": 9,
+          "I": 2,
+          "microtonal_reference": 8,
+          "microtonal_pitch_correct": 0,
+          "microtonal_complete_correct": 0,
+          "ordinary_reference": 179,
+          "ordinary_pitch_correct": 156,
+          "complete_note_recall": 0.7058823529411765,
+          "complete_note_precision": 0.7333333333333333,
+          "complete_note_f1": 0.7193460490463215,
+          "note_error_rate": 0.3048128342245989,
+          "pitch_recall": 0.8342245989304813,
+          "microtonal_pitch_recall": 0.0,
+          "microtonal_complete_recall": 0.0,
+          "ordinary_pitch_recall": 0.8715083798882681,
+          "parse_failures": 0,
+          "false_fractional_on_ordinary": 0,
+          "extra_fractional_predictions": 0,
+          "predicted_fractional_events": 0,
+          "microtonal_pitch_precision": null,
+          "by_alteration": {
+            "1/2": {
+              "reference": 3,
+              "pitch_correct": 0,
+              "complete_correct": 0
+            },
+            "-11/25": {
+              "reference": 5,
+              "pitch_correct": 0,
+              "complete_correct": 0
+            }
+          }
+        },
+        "legacy_test": {
+          "N": 248,
+          "M": 245,
+          "C": 184,
+          "S": 55,
+          "D": 9,
+          "I": 6,
+          "microtonal_reference": 12,
+          "microtonal_pitch_correct": 0,
+          "microtonal_complete_correct": 0,
+          "ordinary_reference": 236,
+          "ordinary_pitch_correct": 211,
+          "complete_note_recall": 0.7419354838709677,
+          "complete_note_precision": 0.7510204081632653,
+          "complete_note_f1": 0.7464503042596349,
+          "note_error_rate": 0.28225806451612906,
+          "pitch_recall": 0.8508064516129032,
+          "microtonal_pitch_recall": 0.0,
+          "microtonal_complete_recall": 0.0,
+          "ordinary_pitch_recall": 0.8940677966101694,
+          "parse_failures": 0,
+          "false_fractional_on_ordinary": 0,
+          "extra_fractional_predictions": 0,
+          "predicted_fractional_events": 0,
+          "microtonal_pitch_precision": null,
+          "by_alteration": {
+            "1/2": {
+              "reference": 4,
+              "pitch_correct": 0,
+              "complete_correct": 0
+            },
+            "-11/25": {
+              "reference": 8,
+              "pitch_correct": 0,
+              "complete_correct": 0
+            }
+          }
+        },
+        "source_synthetic_test": {
+          "N": 384,
+          "M": 371,
+          "C": 124,
+          "S": 239,
+          "D": 21,
+          "I": 8,
+          "microtonal_reference": 64,
+          "microtonal_pitch_correct": 0,
+          "microtonal_complete_correct": 0,
+          "ordinary_reference": 320,
+          "ordinary_pitch_correct": 210,
+          "complete_note_recall": 0.3229166666666667,
+          "complete_note_precision": 0.33423180592991913,
+          "complete_note_f1": 0.32847682119205296,
+          "note_error_rate": 0.6979166666666666,
+          "pitch_recall": 0.546875,
+          "microtonal_pitch_recall": 0.0,
+          "microtonal_complete_recall": 0.0,
+          "ordinary_pitch_recall": 0.65625,
+          "parse_failures": 0,
+          "false_fractional_on_ordinary": 0,
+          "extra_fractional_predictions": 0,
+          "predicted_fractional_events": 0,
+          "microtonal_pitch_precision": null,
+          "by_alteration": {
+            "-11/25": {
+              "reference": 32,
+              "pitch_correct": 0,
+              "complete_correct": 0
+            },
+            "1/2": {
+              "reference": 32,
+              "pitch_correct": 0,
+              "complete_correct": 0
+            }
+          }
+        },
+        "metadata_sha256": "928570505aa836f8960647306005992d2428610c740f2cd496be942da97d7f1a"
+      },
+      "visual_targets_004": {
+        "updates": 6000,
+        "selected_update": 5500,
+        "validation": {
+          "N": 187,
+          "M": 182,
+          "C": 149,
+          "S": 32,
+          "D": 6,
+          "I": 1,
+          "microtonal_reference": 8,
+          "microtonal_pitch_correct": 8,
+          "microtonal_complete_correct": 8,
+          "ordinary_reference": 179,
+          "ordinary_pitch_correct": 162,
+          "complete_note_recall": 0.7967914438502673,
+          "complete_note_precision": 0.8186813186813187,
+          "complete_note_f1": 0.8075880758807588,
+          "note_error_rate": 0.20855614973262032,
+          "pitch_recall": 0.9090909090909091,
+          "microtonal_pitch_recall": 1.0,
+          "microtonal_complete_recall": 1.0,
+          "ordinary_pitch_recall": 0.9050279329608939,
+          "parse_failures": 0,
+          "false_fractional_on_ordinary": 7,
+          "extra_fractional_predictions": 1,
+          "predicted_fractional_events": 16,
+          "microtonal_pitch_precision": 0.5,
+          "by_alteration": {
+            "1/2": {
+              "reference": 3,
+              "pitch_correct": 3,
+              "complete_correct": 3
+            },
+            "-11/25": {
+              "reference": 5,
+              "pitch_correct": 5,
+              "complete_correct": 5
+            }
+          }
+        },
+        "legacy_test": {
+          "N": 248,
+          "M": 246,
+          "C": 194,
+          "S": 51,
+          "D": 3,
+          "I": 1,
+          "microtonal_reference": 12,
+          "microtonal_pitch_correct": 11,
+          "microtonal_complete_correct": 8,
+          "ordinary_reference": 236,
+          "ordinary_pitch_correct": 208,
+          "complete_note_recall": 0.782258064516129,
+          "complete_note_precision": 0.7886178861788617,
+          "complete_note_f1": 0.7854251012145749,
+          "note_error_rate": 0.2217741935483871,
+          "pitch_recall": 0.8830645161290323,
+          "microtonal_pitch_recall": 0.9166666666666666,
+          "microtonal_complete_recall": 0.6666666666666666,
+          "ordinary_pitch_recall": 0.8813559322033898,
+          "parse_failures": 0,
+          "false_fractional_on_ordinary": 13,
+          "extra_fractional_predictions": 0,
+          "predicted_fractional_events": 24,
+          "microtonal_pitch_precision": 0.4583333333333333,
+          "by_alteration": {
+            "1/2": {
+              "reference": 4,
+              "pitch_correct": 3,
+              "complete_correct": 3
+            },
+            "-11/25": {
+              "reference": 8,
+              "pitch_correct": 8,
+              "complete_correct": 5
+            }
+          }
+        },
+        "source_synthetic_test": {
+          "N": 384,
+          "M": 383,
+          "C": 229,
+          "S": 149,
+          "D": 6,
+          "I": 5,
+          "microtonal_reference": 64,
+          "microtonal_pitch_correct": 54,
+          "microtonal_complete_correct": 45,
+          "ordinary_reference": 320,
+          "ordinary_pitch_correct": 202,
+          "complete_note_recall": 0.5963541666666666,
+          "complete_note_precision": 0.597911227154047,
+          "complete_note_f1": 0.5971316818774446,
+          "note_error_rate": 0.4166666666666667,
+          "pitch_recall": 0.6666666666666666,
+          "microtonal_pitch_recall": 0.84375,
+          "microtonal_complete_recall": 0.703125,
+          "ordinary_pitch_recall": 0.63125,
+          "parse_failures": 0,
+          "false_fractional_on_ordinary": 54,
+          "extra_fractional_predictions": 2,
+          "predicted_fractional_events": 115,
+          "microtonal_pitch_precision": 0.46956521739130436,
+          "by_alteration": {
+            "-11/25": {
+              "reference": 32,
+              "pitch_correct": 27,
+              "complete_correct": 22
+            },
+            "1/2": {
+              "reference": 32,
+              "pitch_correct": 27,
+              "complete_correct": 23
+            }
+          }
+        },
+        "metadata_sha256": "9e23e64e539e31fd3451696129b26037544ffc82e26a177a626ef088ba7c1bae"
+      }
+    },
+    "selection": "Compare validation micro-pitch recall, F1 and lower NER under fixed F1 floor; never use test scores to select.",
+    "data_quality": "21 visual/semantic accidental-carry disagreements in existing corpus. Native-preserving visual arm quarantines16training cases only; fixed heldout references stay unchanged.",
+    "documentation": "zeus/README.md",
+    "sources": "zeus/research_sources.json",
+    "error_analysis": "zeus/runs/arabic_error_analysis.json",
+    "tests": "zeus/runs/contract_tests.txt",
+    "limits": [
+      "Tests reused exploratory, not pristine benchmarks.",
+      "Composition-level independence and upstream pretraining overlap unresolved.",
+      "Reference and authored synthetic accuracy is not raw-book transcription accuracy.",
+      "High fractional recall coexists with false fractional predictions; report precision and duration too."
+    ],
+    "publication": "local only",
+    "checks": {
+      "contract_tests_passed": 8,
+      "all_input_pair_and_cache_hashes_checked": 188,
+      "native_sequences_exactly_verified": 34,
+      "cpu_single_image_matches_gpu": true,
+      "rendered_validation_case": "zeus/runs/rendered_validation_comparison/verification.json",
+      "ambiguous_note_drops_selected_validation_and_tests": 0
+    },
+    "visual_review": "Recovered fractional sign with extra sign and wrong meter/rhythm; illustrates metric limits, not full-notation fidelity."
+  },
+  "in_progress_dataset_v4": {
+    "status": "Complete on 2026-11-20",
+    "release": "datasets/arabic_book_v4/release_verification.json",
+    "training_performed": false,
+    "historic_pause_state": "datasets/arabic_book_v4/PAUSED_STATE.json"
+  },
+  "historical_dataset_before_v4": {
+    "raw": "/home/charbelmanih/Documents/Dataset",
+    "active": "datasets/arabic_expansion_v3/paired_dataset",
+    "counts": {
+      "train": 154,
+      "validation": 8,
+      "legacy_test": 10,
+      "separate_synthetic_test": 16
+    },
+    "train_notes": 3266,
+    "train_microtones": 718,
+    "new_pairs_previous_round": {
+      "train": 64,
+      "separate_test": 16
+    },
+    "separate_test": "datasets/arabic_scan_holdout_v1/paired_dataset",
+    "provenance": "crnn/SCAN_DATASET_V3.md",
+    "registry": "datasets/dataset_registry.json"
+  },
+  "v4_findings": [
+    "Paused 2026-11-17 with 1869 prepared staffs,1202 drafts,16 prototypes and no large paired corpus. Resumed 2026-11-20 and completed all source staff authoring.",
+    "Whole-staff teacher: 1852 adapted successful,6 native retry successful,11 segmented retries with9 complete-tile and2 partial-tile seeds. These counts describe decode success, not accuracy.",
+    "8808 authored pairs=8616 new staff-derived+192 revisions of188 old examples. Four exact duplicates removed;8804 validated. Canonical family/guard split admits5326;3478 kept outside training.",
+    "Conservative families use16 diatonic pitches or16 transposition-invariant intervals; conflicting historical train/test family56/62 excluded; full adjacent-spread buffers propagate across entire families. No shared source/family/parent/exact hashes or16-element fingerprints and no adjacent cross-split spreads.",
+    "Additional source whole-melody screening (ratio>=.92,>=20matching elements,relative length>=.8,candidates via8-element fingerprints) and notation-image cosine>=.985 found zero flags after exclusions. Not a certified musicological composition-isolation proof.",
+    "Every accepted image has both Arabic signs and explicit ordinary accidentals/natural cancellations. All accepted rendered glyph and exact numeric/visual pitch-duration checks pass. AI viewed208samples spanning173sourcepages, not all8804images.",
+    "Train-only62-token export vocabulary has no held-out unknowns. Separate JSONL and exact native Zeus96px caches ready; loader defaults training and locks test unless explicitly opted in. Cache range check permits1e-6 floating-point interpolation tolerance; no preprocessing clamp or model change.",
+    "No new model training or accuracy measurement in this build. Existing reported SMT/CRNN/Zeus results remain historical."
+  ],
+  "V4_training": {
+    "report": "BOOK_V4_TRAINING_REPORT.md",
+    "results_csv": "artifacts/book_v4_training/comparison.csv",
+    "results_json": "artifacts/book_v4_training/comparison.json",
+    "historical_run_index": "artifacts/book_v4_training/historical_run_index.json",
+    "alteration_breakdown": "artifacts/book_v4_training/alteration_breakdown.csv",
+    "weight_checks": "artifacts/book_v4_training/weight_checks.json",
+    "runs": {
+      "SMT": "smt/runs/book_v4_002",
+      "CRNN": "crnn/runs/book_v4_002",
+      "Zeus": "zeus/runs/book_v4_002",
+      "page-omr": "artifacts/page_omr/runs/book_v4_002"
+    },
+    "selection": "V4 validation only, all 1065 examples, full decoded metrics",
+    "dataset_manifest_sha256": "3776ce95385af5a0f741589bf323166e26934960e144fc46acda58a210f0478c",
+    "test_pairs": 702,
+    "secondary_test_spreads": [
+      52,
+      78
+    ],
+    "failed_attempts": {
+      "crnn/runs/book_v4_001.log": "Metric pooling included undefined per-example rates; stopped before updates.",
+      "zeus/runs/book_v4_001.log": "Metric pooling included undefined per-example rates; stopped before updates.",
+      "smt/runs/book_v4_001.log": "Metric pooling included undefined per-example rates; stopped before updates.",
+      "artifacts/page_omr/runs/book_v4_001.log": "Notation converter dependency missing in GPU environment; stopped before updates."
+    }
+  },
+  "NotA": {
+    "report": "NOTA_V4_REPORT.md",
+    "run": "nota/runs/book_v4_001",
+    "native_checkpoint": ".model-cache/nota/native.pt",
+    "native_sha256": "b4a63f24e9acc5e47516385e06a008dccb6264e1e7db9ada0710357e6b6c46b4",
+    "selected_checkpoint": "/home/charbelmanih/Documents/OMR-CharbelManih/OMR-CharbelManih/nota/runs/book_v4_001/training/weights/epoch4.pt",
+    "completed_run_updates": 1470,
+    "selected_updates": 1470,
+    "native_test": {
+      "N": 15748,
+      "M": 15737,
+      "C": 1324,
+      "S": 14404,
+      "D": 20,
+      "I": 9,
+      "microtonal_reference": 2520,
+      "microtonal_pitch_correct": 0,
+      "microtonal_complete_correct": 0,
+      "pitch_substitutions": 2650,
+      "duration_substitutions": 14173,
+      "alteration_substitutions": 2559,
+      "ordinary_S": 11889,
+      "ordinary_D": 15,
+      "ordinary_I": 9,
+      "microtonal_S": 2515,
+      "microtonal_D": 5,
+      "microtonal_I": 0,
+      "ordinary_reference": 13228,
+      "ordinary_pitch_correct": 13078,
+      "predicted_fractional": 0,
+      "examples": 702,
+      "overall": 0.08407416814833629,
+      "f1": 0.08410354136890583,
+      "arabic_pitch": 0.0,
+      "arabic_complete": 0.0,
+      "arabic_precision": null,
+      "pitch_recall": 0.8304546609093219,
+      "parse_failures": 1
+    },
+    "adapted_test": {
+      "N": 15748,
+      "M": 15726,
+      "C": 15553,
+      "S": 173,
+      "D": 22,
+      "I": 0,
+      "microtonal_reference": 2520,
+      "microtonal_pitch_correct": 2486,
+      "microtonal_complete_correct": 2469,
+      "pitch_substitutions": 80,
+      "duration_substitutions": 94,
+      "alteration_substitutions": 23,
+      "ordinary_S": 127,
+      "ordinary_D": 17,
+      "ordinary_I": 0,
+      "microtonal_S": 46,
+      "microtonal_D": 5,
+      "microtonal_I": 0,
+      "ordinary_reference": 13228,
+      "ordinary_pitch_correct": 13160,
+      "predicted_fractional": 2494,
+      "examples": 702,
+      "overall": 0.9876174752349505,
+      "f1": 0.9883078096206392,
+      "arabic_pitch": 0.9865079365079366,
+      "arabic_complete": 0.9797619047619047,
+      "arabic_precision": 0.9967923015236567,
+      "pitch_recall": 0.9935229870459741,
+      "parse_failures": 1
+    },
+    "arabic_by_alteration": {
+      "-11/25": {
+        "reference": 1260,
+        "exact_pitch": 1252,
+        "exact_pitch_duration": 1241,
+        "predicted": 1256
+      },
+      "1/2": {
+        "reference": 1260,
+        "exact_pitch": 1234,
+        "exact_pitch_duration": 1228,
+        "predicted": 1238
+      }
+    },
+    "task": "Spatial detection and geometry-based monophonic note reading",
+    "historical_models_preserved": true
+  }
+}

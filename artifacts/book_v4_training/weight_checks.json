@@ -1,0 +1,50 @@
+{
+  "SMT": {
+    "encoder.embeddings.layernorm.weight": {
+      "identical": true,
+      "max_abs_change": 0.0
+    },
+    "decoder.out_layer.weight": {
+      "identical": false,
+      "max_abs_change": 0.22185057401657104
+    }
+  },
+  "CRNN": {
+    "cnn.0.0.weight": {
+      "identical": false,
+      "max_abs_change": 0.013190209865570068
+    },
+    "forward_stack.weight_ih_l0": {
+      "identical": false,
+      "max_abs_change": 0.044692233204841614
+    },
+    "head.weight": {
+      "identical": false,
+      "max_abs_change": 0.29736506938934326
+    }
+  },
+  "Zeus": {
+    "convs.0.weight": {
+      "identical": false,
+      "max_abs_change": 0.004579365253448486
+    },
+    "encoder_rnns.0.weight_ih_l0": {
+      "identical": false,
+      "max_abs_change": 0.011860072612762451
+    },
+    "output.weight": {
+      "identical": false,
+      "max_abs_change": 0.19928526878356934
+    }
+  },
+  "page-omr": {
+    "token_embedding.weight": {
+      "identical": false,
+      "max_abs_change": 0.04676429554820061
+    },
+    "layers.3.cross_attn.q_proj.weight": {
+      "identical": false,
+      "max_abs_change": 0.013226490467786789
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "parent": "crnn/runs/augmented_arabic_005/pilot/best.pt",
+  "new_train_pairs": 64,
+  "training_set": "datasets/arabic_expansion_v3/paired_dataset",
+  "split_counts": {
+    "train": 154,
+    "validation": 8,
+    "legacy_test": 10
+  },
+  "fresh_test": "datasets/arabic_scan_holdout_v1/paired_dataset",
+  "fresh_test_examples": 16,
+  "fresh_source_pages": [
+    "059_left",
+    "062_right"
+  ],
+  "new_training_steps": 20000,
+  "learning_rate": 3e-05,
+  "cnn_learning_rate": 6e-06,
+  "seed": 41,
+  "augmentation": "same train-only scale/padding/mild-blur/noise as prior run",
+  "replay": "threefold original legacy training microtone staffs",
+  "selection": "old validation only: Arabic recall first, then complete-note F1, then lower NER; F1 >= parent minus 0.03; parent included",
+  "fresh_test_policy": "Record before-training scores, then evaluate selected model only after validation selection; no selection or parameter changes based on new test results.",
+  "teacher": "independent CRNN, saved raw predictions; authored exercises not certified source transcription",
+  "scope": "source-spread-disjoint synthetic generalization, not proven unseen-piece or raw-book accuracy"
+}
