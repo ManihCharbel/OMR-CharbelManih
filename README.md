@@ -9,7 +9,7 @@ monophonic treble staves. Accuracy on the original book scans is unmeasured.
 
 **Publication scope:** This repository contains the project documentation, code, aggregate results, and a small gallery. Dataset pairs, full per-example exports, model weights, and archives are stored in the local research workspace.
 
-**V4 notation examples:** [Twenty generated staves and MusicXML references](examples/v4-notation/) illustrate the accidental mix reported for the lab copy. Across these examples, 6% of notes carry a printed natural sign.
+**Dataset provenance correction:** The project author reports that the models were trained on the V4 dataset stored on the lab computer, where 6% of notes had a printed natural sign. The author identified the previously published gallery as coming from a different dataset, so it was withdrawn. [Twenty generated representative examples and their MusicXML references](examples/v4-notation/) illustrate the reported mix. The lab dataset was unavailable for an independent count or for matching against the saved run manifests. The existing score tables are retained as historical results.
 
 **Handoff:** Start with the [experiment decisions](#experiment-decisions-and-handoff)
 for the rationale, rejected runs, and open questions. Use
@@ -19,7 +19,7 @@ and the run metadata linked below as the source of numerical results.
 - [Three training phases and results](#three-training-phases-on-the-same-arabic-book-v4-test)
 - [Dataset construction and split](#ready-dataset-arabic-book-v4-2026-11-20)
 - [Decisions by model and rejected approaches](#experiment-decisions-and-handoff)
-- [Annotated before-and-after gallery](#annotated-before-and-after-gallery)
+- [Representative V4 notation examples](#representative-v4-notation-examples)
 - [Exact training commands and artifacts](#reproduce-the-v4-runs)
 - [Run-by-run and operational reference](#full-project-reference-for-the-next-agent)
 
@@ -434,103 +434,11 @@ fractional key signatures. The sequence outputs can carry barline markers,
 but V4 does not report barline placement accuracy. NotA's local reader
 does not build a measure, key signature or full score.
 
-The same held-out staff, `078_left_staff06_w00_v1`, is shown below. The
-prediction rows re-engrave saved pitched events in a common layout, so
-they omit meter, rests and measure boundaries. Red boxes mark changed
-predicted notes, purple marks insertions, and the blue box shows an omitted
-reference note. This example was selected to illustrate kinds of errors.
-Its scores do not replace the pooled benchmark. For full model outputs,
-inspect the raw token streams or detector events in the run files.
+## Representative V4 notation examples
 
-[Open the earlier combined comparison](artifacts/v4_visual_comparison/five_model_comparison.png)
-
-## Annotated before-and-after gallery
-
-Each image shows **one model**. The top row is the exact rendered test input
-with the reference notes. The bottom row is a MuseScore re-engraving of that
-model's saved V4 predicted pitches and durations. The re-engraved row uses a
-common layout, so its spacing, beams, measure boundaries and rests are
-outside the comparison. Note numbers link corresponding positions across
-the two rows.
-
-**Green** highlights examples of correct notes, **red** marks a changed
-pitch or duration, **blue** marks an omitted note on the input, and
-**purple** marks an extra note on the prediction. Each label beneath the
-staff says exactly what changed. The top-right counts cover the whole
-staff. The same three held-out examples appear for every model to make
-their predictions comparable. These examples illustrate error types
-and do not replace the pooled test scores.
-
-### SMT
-
-![SMT comparison. The model kept note 5's rhythm but read the slash-flat as an ordinary flat. Green boxes identify exact note matches.](artifacts/v4_model_gallery/smt-1.png)
-
-<details>
-<summary>Two more SMT examples</summary>
-
-![SMT input and prediction on staff 052-left](artifacts/v4_model_gallery/smt-2.png)
-
-![SMT input and prediction on staff 078-right](artifacts/v4_model_gallery/smt-3.png)
-
-</details>
-
-### PrIMuS CRNN
-
-![CRNN comparison. It read notes 5 and 8 as naturals and inserted fractional alterations on ordinary notes 21 and 22.](artifacts/v4_model_gallery/crnn-1.png)
-
-<details>
-<summary>Two more CRNN examples</summary>
-
-![CRNN input and prediction on staff 052-left](artifacts/v4_model_gallery/crnn-2.png)
-
-![CRNN input and prediction on staff 078-right](artifacts/v4_model_gallery/crnn-3.png)
-
-</details>
-
-### Zeus
-
-![Zeus comparison. It misread accidentals and predicted an extra note. The extra note is purple.](artifacts/v4_model_gallery/zeus-1.png)
-
-<details>
-<summary>Two more Zeus examples</summary>
-
-![Zeus input and prediction on staff 052-left](artifacts/v4_model_gallery/zeus-2.png)
-
-![Zeus input and prediction on staff 078-right](artifacts/v4_model_gallery/zeus-3.png)
-
-</details>
-
-### page-omr
-
-![Page-omr comparison. It got two Arabic pitches right but changed an ordinary natural into a quarter-sharp and appended six extra notes.](artifacts/v4_model_gallery/page-omr-3.png)
-
-<details>
-<summary>Two more page-omr examples</summary>
-
-![Page-omr input and prediction on staff 078-left](artifacts/v4_model_gallery/page-omr-1.png)
-
-![Page-omr input and prediction on staff 052-left](artifacts/v4_model_gallery/page-omr-2.png)
-
-</details>
-
-### NotA
-
-![NotA comparison. The blue box shows G4 quarter-sharp at note 16, which is missing from the prediction.](artifacts/v4_model_gallery/nota-1.png)
-
-<details>
-<summary>Two more NotA examples</summary>
-
-![NotA input and prediction on staff 052-left. The exact-note tally is 21 of 21.](artifacts/v4_model_gallery/nota-2.png)
-
-![NotA input and prediction on staff 078-right](artifacts/v4_model_gallery/nota-3.png)
-
-</details>
-
-The [gallery generator](scripts/annotate_v4_examples.py) reads saved
-`test_selected.json` records and rechecks the alignments, then verifies
-that each prediction retains its exact pitched events through a MuseScore
-round trip. Rebuilding requires the local authored SVGs for reference glyph
-positions and the MuseScore install. It does not run or retrain the models.
+The [20 generated examples](examples/v4-notation/) show the notation mix
+reported for the lab dataset. Each has a staff image and a MusicXML reference.
+These figures are input examples. They have no accompanying model predictions.
 
 ## What a subsequent agent should verify first
 
@@ -835,15 +743,10 @@ extra fractional predictions separately through precision.
 | page-omr | 957 / 303 | 1,036 / 224 |
 | NotA | 1,252 / 8 | 1,234 / 26 |
 
-Zeus led on quarter-sharps by eight correct pitches despite NotA leading
-on both signs combined. On the illustrated staff alone, page-omr got all
-four Arabic pitches right, while NotA omitted G4 quarter-sharp at note 16.
-SMT read note 5 as an ordinary flat, CRNN read notes 5 and 8 as naturals,
-and Zeus added one pitched event. The single illustration intentionally
-shows different mistakes. Use the pooled results to rank models on this
-benchmark. [Sequence breakdown](artifacts/book_v4_training/alteration_breakdown.csv),
-[NotA breakdown](NOTA_V4_REPORT.md),
-[annotated sample](artifacts/v4_visual_comparison/five_model_comparison.png)
+In the recorded comparison, Zeus led NotA on quarter-sharps by eight
+correct pitches, and NotA led when both signs were combined.
+[Sequence breakdown](artifacts/book_v4_training/alteration_breakdown.csv)
+[NotA breakdown](NOTA_V4_REPORT.md)
 
 ### Checkpoint and runtime map
 
