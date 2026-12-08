@@ -441,6 +441,18 @@ The [20 generated examples](examples/v4-notation/) show the notation mix
 reported for the lab dataset. Each has a staff image and a MusicXML reference.
 These figures are input examples. They have no accompanying model predictions.
 
+Across the 20 published examples, the 800 notes have the following printed signs.
+
+| Sign | Count | Share |
+| --- | ---: | ---: |
+| Natural | 48 | 6% |
+| Ordinary flat | 128 | 16% |
+| Ordinary sharp | 8 | 1% |
+| Slash-flat (half-flat) | 56 | 7% |
+| Quarter-sharp (half-sharp) | 56 | 7% |
+| No printed accidental | 504 | 63% |
+| **Total** | **800** | **100%** |
+
 ## What a subsequent agent should verify first
 
 1. Match the V4 manifest, split-plan and checkpoint identities to the run
