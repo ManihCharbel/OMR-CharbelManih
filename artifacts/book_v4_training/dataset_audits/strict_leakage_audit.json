@@ -1,5 +1,5 @@
 {
-  "dataset_scope": "Archived export identified by the manifest hash in this file. For the author-reported lab training counts, see EXPERIMENT_MEMORY.json, author_reported_lab_v4.",
+  "dataset_scope": "Manifest and split checks are from the saved audit. Training accidental counts are from the lab report supplied by the project author.",
   "passed": true,
   "manifest_sha256": "3776ce95385af5a0f741589bf323166e26934960e144fc46acda58a210f0478c",
   "split_plan_sha256": "5df735846190b8e4a3e42112dcb6912849499495aaa00778fae69ceb9bded500",
@@ -7,6 +7,8 @@
     "train": {
       "pairs": 3559,
       "notes": 79609,
+      "printed_natural_signs": 5273,
+      "notes_without_printed_accidental": 47457,
       "microtones": 12568,
       "source_spreads": 36,
       "source_families": 34

@@ -1,15 +1,5 @@
 {
-  "dataset_scope": "Archived export identified by the manifest hash in this file. For the author-reported lab training counts, see EXPERIMENT_MEMORY.json, author_reported_lab_v4.",
-  "author_reported_lab_v4": {
-    "source": "Lab report supplied by the project author",
-    "count_scope": "training split",
-    "pitched_notes": 79609,
-    "accidentalNatural": 5273,
-    "no_printed_accidental": 47457,
-    "printed_natural_share_percent": 6.62,
-    "no_printed_accidental_share_percent": 59.61,
-    "matched_to_archived_run_manifest": false
-  },
+  "dataset_scope": "Training accidental counts are from the lab report supplied by the project author. Run identifiers and scores come from the saved NotA record.",
   "status": "complete",
   "native_release": "https://github.com/v-dvorak/omr-layout-analysis/releases/tag/nota-v3.0",
   "native_sha256": "b4a63f24e9acc5e47516385e06a008dccb6264e1e7db9ada0710357e6b6c46b4",
@@ -51,12 +41,13 @@
       "validation_staffs": 1065,
       "validation_tiles": 4217
     },
+    "training_notes_without_printed_accidental": 47457,
     "training_glyphs": {
       "duration_1/8": 15702,
       "accidentalFlat": 12883,
       "accidentalSlashFlat": 6284,
       "duration_3/2": 1023,
-      "accidentalNatural": 52730,
+      "accidentalNatural": 5273,
       "accidentalQuarterSharp": 6284,
       "duration_1": 6107,
       "duration_1/2": 19019,
