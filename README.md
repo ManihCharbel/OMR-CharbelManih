@@ -9,7 +9,7 @@ monophonic treble staves. Accuracy on the original book scans is unmeasured.
 
 **Publication scope:** This repository contains the project documentation, code, aggregate results, and a small gallery. Dataset pairs, full per-example exports, model weights, and archives are stored in the local research workspace.
 
-**Dataset provenance correction:** The project author reports that the models were trained on the V4 dataset stored on the lab computer, where 6% of notes had a printed natural sign. The author identified the previously published gallery as coming from a different dataset, so it was withdrawn. [Twenty generated representative examples and their MusicXML references](examples/v4-notation/) illustrate the reported mix. The lab dataset was unavailable for an independent count or for matching against the saved run manifests. The existing score tables are retained as historical results.
+**Dataset provenance correction:** The project author reports that the models were trained on the 5,326-staff V4 dataset stored on the lab computer. The [reported accidental mix](#representative-v4-notation-examples) is listed below. The author identified the previously published gallery as coming from a different dataset, so it was withdrawn. [Twenty generated representative examples and their MusicXML references](examples/v4-notation/) illustrate the reported mix. The lab dataset was unavailable for an independent count or for matching against the saved run manifests. The existing score tables are retained as historical results.
 
 **Handoff:** Start with the [experiment decisions](#experiment-decisions-and-handoff)
 for the rationale, rejected runs, and open questions. Use
@@ -441,17 +441,17 @@ The [20 generated examples](examples/v4-notation/) show the notation mix
 reported for the lab dataset. Each has a staff image and a MusicXML reference.
 These figures are input examples. They have no accompanying model predictions.
 
-Across the 20 published examples, the 800 notes have the following printed signs.
+The first column of figures gives the distribution reported by the project author for the full 5,326-staff lab dataset. The second gives the counts verified in the 20 generated examples.
 
-| Sign | Count | Share |
+| Printed sign | Lab V4 share (author-reported) | Count in published examples |
 | --- | ---: | ---: |
-| Natural | 48 | 6% |
-| Ordinary flat | 128 | 16% |
-| Ordinary sharp | 8 | 1% |
-| Slash-flat (half-flat) | 56 | 7% |
-| Quarter-sharp (half-sharp) | 56 | 7% |
-| No printed accidental | 504 | 63% |
-| **Total** | **800** | **100%** |
+| Natural | 6% | 48 |
+| Ordinary flat | 16% | 128 |
+| Ordinary sharp | 1% | 8 |
+| Slash-flat (half-flat) | 7% | 56 |
+| Quarter-sharp (half-sharp) | 7% | 56 |
+| No printed accidental | 63% | 504 |
+| **Total** | **100%** | **800** |
 
 ## What a subsequent agent should verify first
 
