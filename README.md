@@ -9,6 +9,8 @@ monophonic treble staves. Accuracy on the original book scans is unmeasured.
 
 **Publication scope:** This repository contains the project documentation, code, aggregate results, and a small gallery. Dataset pairs, full per-example exports, model weights, and archives are stored in the local research workspace.
 
+**V4 notation examples:** [Twenty generated staves and MusicXML references](examples/v4-notation/) illustrate the accidental mix reported for the lab copy. Across these examples, 6% of notes carry a printed natural sign.
+
 **Handoff:** Start with the [experiment decisions](#experiment-decisions-and-handoff)
 for the rationale, rejected runs, and open questions. Use
 [EXPERIMENT_MEMORY.json](EXPERIMENT_MEMORY.json) as the machine-readable index

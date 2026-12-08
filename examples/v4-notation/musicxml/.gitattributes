@@ -1,0 +1,2 @@
+# Keep the byte-level hashes in the manifest valid on Windows and Linux.
+*.musicxml text eol=lf
