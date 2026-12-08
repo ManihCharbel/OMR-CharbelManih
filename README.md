@@ -9,7 +9,7 @@ monophonic treble staves. Accuracy on the original book scans is unmeasured.
 
 **Publication scope:** This repository contains the project documentation, code, aggregate results, and a small gallery. Dataset pairs, full per-example exports, model weights, and archives are stored in the local research workspace.
 
-**Dataset provenance correction:** The project author reports that the models were trained on the 5,326-staff V4 dataset stored on the lab computer. The [reported accidental mix](#representative-v4-notation-examples) is listed below. The author identified the previously published gallery as coming from a different dataset, so it was withdrawn. [Twenty generated representative examples and their MusicXML references](examples/v4-notation/) illustrate the reported mix. The lab dataset was unavailable for an independent count or for matching against the saved run manifests. The existing score tables are retained as historical results.
+**Lab V4 dataset:** The project author reports that the models were trained on the 5,326-staff V4 dataset stored on the lab computer. The [reported accidental mix](#representative-v4-notation-examples) is listed below. [Twenty generated representative examples and their MusicXML references](examples/v4-notation/) illustrate the reported mix. The lab dataset was unavailable for an independent count or for matching against the saved run manifests. The existing score tables are retained as historical results.
 
 **Handoff:** Start with the [experiment decisions](#experiment-decisions-and-handoff)
 for the rationale, rejected runs, and open questions. Use
@@ -128,7 +128,7 @@ older train anchor at spread 53.
 
 The counts and notation rules in this section describe the archived export at
 `datasets/arabic_book_v4/paired_dataset/`. The lab dataset described in the
-provenance correction above is unavailable here. Its exact staff and note
+lab V4 section above is unavailable here. Its exact staff and note
 counts by split have yet to be verified from its manifest. The
 [training report](BOOK_V4_TRAINING_REPORT.md) and [NotA report](NOTA_V4_REPORT.md)
 retain the recorded benchmark runs.
@@ -170,9 +170,7 @@ it does not certify musicological piece identities or unknown pretraining overla
 New staff-derived exercises have four variants and four meters (4/4, 3/4, 6/8,
 10/16), ordinary notes, dotted/short rhythms and complete triplet groups. Every
 accepted image includes both **slash-flat −11/25** and **quarter-sharp +1/2**.
-Every pitched note carries an explicit accidental, including natural cancellations.
-This addresses the earlier hidden-cancellation ambiguity without rewriting the
-old test references. Automatic checks passed for every accepted pair: authored
+Automatic checks passed for every accepted pair: authored
 and rendered pitch/duration agreement, full measures, glyph-based LMX roundtrip,
 rendered accidental shapes/counts, a single staff, and unclipped image bounds.
 AI visual review covered **208 sampled pairs across all 173 music-bearing regions**,
