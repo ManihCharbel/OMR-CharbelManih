@@ -17,7 +17,7 @@ for the rationale, rejected runs, and open questions. Use
 and the run metadata linked below as the source of numerical results.
 
 - [Three training phases and results](#three-training-phases-on-the-same-arabic-book-v4-test)
-- [Dataset construction and split](#ready-dataset-arabic-book-v4-2026-11-20)
+- [Archived dataset construction and split](#archived-dataset-release-2026-11-20)
 - [Decisions by model and rejected approaches](#experiment-decisions-and-handoff)
 - [Representative V4 notation examples](#representative-v4-notation-examples)
 - [Exact training commands and artifacts](#reproduce-the-v4-runs)
@@ -124,12 +124,14 @@ older train anchor at spread 53.
 - [SMT run](smt/runs/book_v4_002/metadata.json), [CRNN run](crnn/runs/book_v4_002/metadata.json), [Zeus run](zeus/runs/book_v4_002/metadata.json), [page-omr run](artifacts/page_omr/runs/book_v4_002/metadata.json), [NotA run](nota/runs/book_v4_001/metadata.json)
 - [Experiment memory and provenance](EXPERIMENT_MEMORY.json)
 
-## Ready dataset: Arabic Book V4 (2026-11-20)
+## Archived dataset release (2026-11-20)
 
-Use **`datasets/arabic_book_v4/paired_dataset/`** for V4 training. Dataset
-paths are shared across model folders. Historical V2/V3 results are given
-below. The complete V4 baseline tables are in the [V4 training report](BOOK_V4_TRAINING_REPORT.md).
-The fifth approach is documented in the [NotA V4 report](NOTA_V4_REPORT.md).
+The counts and notation rules in this section describe the archived export at
+`datasets/arabic_book_v4/paired_dataset/`. The lab dataset described in the
+provenance correction above is unavailable here. Its exact staff and note
+counts by split have yet to be verified from its manifest. The
+[training report](BOOK_V4_TRAINING_REPORT.md) and [NotA report](NOTA_V4_REPORT.md)
+retain the recorded benchmark runs.
 
 All **92 original files** in `Documents/Dataset` were inventoried and hashed:
 183 page regions, including **173 music-bearing regions** and ten non-score
@@ -181,9 +183,8 @@ Zeus drafts supply pitch seeds; durations and unsupported alterations are explic
 normalized and fractional signs deliberately inserted. Eleven failed whole-staff
 drafts were retried as non-overlapping half-staff images; two retain partial-tile
 coverage, recorded in provenance. Every new rendered image has its own checked
-MusicXML truth. The V4 results above measure recognition of those rendered
-scores. All examples contain fractional signs, explicit ordinary
-accidentals, and one rendering style, so real-scan generalization still needs testing.
+MusicXML truth. This archive contains fractional signs, explicit ordinary accidentals,
+and one rendering style. Generalization to real scans still needs testing.
 
 Training inputs are ready under `training_export/`: separate train/validation/test
 JSONL files, visual LMX targets, a **62-token vocabulary fitted on train only**
