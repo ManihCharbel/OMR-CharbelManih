@@ -9,7 +9,7 @@ monophonic treble staves. Accuracy on the original book scans is unmeasured.
 
 **Publication scope:** This repository contains the project documentation, code, aggregate results, and a small gallery. Dataset pairs, full per-example exports, model weights, and archives are stored in the local research workspace.
 
-**Lab V4 dataset:** The project author reports that the models were trained on the 5,326-staff V4 dataset stored on the lab computer. The [reported accidental mix](#representative-v4-notation-examples) is listed below. [Twenty generated representative examples and their MusicXML references](examples/v4-notation/) illustrate the reported mix. The lab dataset was unavailable for an independent count or for matching against the saved run manifests. The existing score tables are retained as historical results.
+**Lab V4 dataset:** The project author reports that the models were trained on the 5,326-staff V4 dataset stored on the lab computer. The [reported accidental mix](#representative-v4-notation-examples) is listed below. [Twenty generated representative examples and their MusicXML references](examples/v4-notation/) illustrate the reported mix. The author reports 5,273 printed natural signs and approximately 47,000 notes with no printed accidental. The total pitched-note count and counts by split for the lab copy were not supplied, so a precise share cannot be calculated from these counts. The lab dataset was unavailable for matching against the saved run manifests. The existing score tables are retained as historical results.
 
 **Handoff:** Start with the [experiment decisions](#experiment-decisions-and-handoff)
 for the rationale, rejected runs, and open questions. Use

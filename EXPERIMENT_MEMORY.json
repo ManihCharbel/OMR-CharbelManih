@@ -10,6 +10,15 @@
     "Continue reasonable local research/training autonomously.",
     "Exclude SMT, the tested PrIMuS CRNN and HOMR lineage when choosing the next model."
   ],
+  "author_reported_lab_v4": {
+    "source": "Counts reported by the project author",
+    "staff_count": 5326,
+    "printed_natural_signs": 5273,
+    "notes_without_printed_accidental_approximate": 47000,
+    "total_pitched_notes": null,
+    "split_counts_available": false,
+    "matched_to_archived_run_manifests": false
+  },
   "datasets": {
     "raw": "/home/charbelmanih/Documents/Dataset",
     "active": "datasets/arabic_book_v4/paired_dataset",
