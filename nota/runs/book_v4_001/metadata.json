@@ -1,5 +1,15 @@
 {
   "dataset_scope": "Archived export identified by the manifest hash in this file. For the author-reported lab training counts, see EXPERIMENT_MEMORY.json, author_reported_lab_v4.",
+  "author_reported_lab_v4": {
+    "source": "Lab report supplied by the project author",
+    "count_scope": "training split",
+    "pitched_notes": 79609,
+    "accidentalNatural": 5273,
+    "no_printed_accidental": 47457,
+    "printed_natural_share_percent": 6.62,
+    "no_printed_accidental_share_percent": 59.61,
+    "matched_to_archived_run_manifest": false
+  },
   "status": "complete",
   "native_release": "https://github.com/v-dvorak/omr-layout-analysis/releases/tag/nota-v3.0",
   "native_sha256": "b4a63f24e9acc5e47516385e06a008dccb6264e1e7db9ada0710357e6b6c46b4",
