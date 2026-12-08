@@ -1,4 +1,5 @@
 {
+  "dataset_scope": "Archived export identified by the manifest hash in this file. For the author-reported lab training counts, see EXPERIMENT_MEMORY.json, author_reported_lab_v4.",
   "passed": true,
   "manifest_sha256": "3776ce95385af5a0f741589bf323166e26934960e144fc46acda58a210f0478c",
   "exact_ready_files": 10652,

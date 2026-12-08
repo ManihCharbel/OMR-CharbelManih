@@ -15,8 +15,11 @@
     "staff_count": 5326,
     "printed_natural_signs": 5273,
     "notes_without_printed_accidental_approximate": 47000,
-    "total_pitched_notes": null,
-    "split_counts_available": false,
+    "count_scope": "training split",
+    "training_pitched_notes": 79609,
+    "training_printed_natural_share_percent": 6.62,
+    "training_no_printed_accidental_share_percent_approximate": 60,
+    "validation_and_test_accidental_breakdown_available": false,
     "matched_to_archived_run_manifests": false
   },
   "datasets": {

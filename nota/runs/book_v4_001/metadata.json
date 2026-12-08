@@ -1,4 +1,5 @@
 {
+  "dataset_scope": "Archived export identified by the manifest hash in this file. For the author-reported lab training counts, see EXPERIMENT_MEMORY.json, author_reported_lab_v4.",
   "status": "complete",
   "native_release": "https://github.com/v-dvorak/omr-layout-analysis/releases/tag/nota-v3.0",
   "native_sha256": "b4a63f24e9acc5e47516385e06a008dccb6264e1e7db9ada0710357e6b6c46b4",

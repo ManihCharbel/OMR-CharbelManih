@@ -9,7 +9,7 @@ monophonic treble staves. Accuracy on the original book scans is unmeasured.
 
 **Publication scope:** This repository contains the project documentation, code, aggregate results, and a small gallery. Dataset pairs, full per-example exports, model weights, and archives are stored in the local research workspace.
 
-**Lab V4 dataset:** The project author reports that the models were trained on the 5,326-staff V4 dataset stored on the lab computer. The [reported accidental mix](#representative-v4-notation-examples) is listed below. [Twenty generated representative examples and their MusicXML references](examples/v4-notation/) illustrate the reported mix. The author reports 5,273 printed natural signs and approximately 47,000 notes with no printed accidental. The total pitched-note count and counts by split for the lab copy were not supplied, so a precise share cannot be calculated from these counts. The lab dataset was unavailable for matching against the saved run manifests. The existing score tables are retained as historical results.
+**Lab V4 dataset:** The project author reports that the models were trained on the 5,326-staff V4 dataset stored on the lab computer. [Representative notation examples](#representative-v4-notation-examples) are listed below. [Twenty generated representative examples and their MusicXML references](examples/v4-notation/) illustrate the reported mix. For the lab training split, the author reports 79,609 pitched notes, including 5,273 with a printed natural sign (6.62%) and approximately 47,000 with no printed accidental (about 60%). The lab dataset was unavailable for matching against the saved run manifests. The existing score tables are retained as historical results.
 
 **Handoff:** Start with the [experiment decisions](#experiment-decisions-and-handoff)
 for the rationale, rejected runs, and open questions. Use
@@ -439,9 +439,9 @@ The [20 generated examples](examples/v4-notation/) show the notation mix
 reported for the lab dataset. Each has a staff image and a MusicXML reference.
 These figures are input examples. They have no accompanying model predictions.
 
-The first column of figures gives the distribution reported by the project author for the full 5,326-staff lab dataset. The second gives the counts verified in the 20 generated examples.
+These counts and percentages describe the 20 published notation examples.
 
-| Printed sign | Lab V4 share (author-reported) | Count in published examples |
+| Printed sign | Share in published examples | Count in published examples |
 | --- | ---: | ---: |
 | Natural | 6% | 48 |
 | Ordinary flat | 16% | 128 |
